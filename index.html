@@ -1,727 +1,421 @@
+<!DOCTYPE html>
 
-<html lang="en">
+<html lang="en"><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1" name="viewport"/><title>Musaddiq Al Ali | Computational Mechanics</title><style>*{box-sizing:border-box}body{margin:0;color:#102944;font:16px/1.65 Arial,sans-serif;background:#f6f8fa;min-height:100vh;display:flex;flex-direction:column}main{flex:1}.wrap{width:min(1160px,89%);margin:auto}header{background:white}header .wrap,nav,.brand,.actions,.bio,footer .wrap{display:flex;align-items:center;gap:30px}header .wrap{justify-content:space-between;height:84px}.brand{font:bold 22px Arial;gap:11px;letter-spacing:-.8px}a{color:inherit;text-decoration:none}nav,.actions,footer{font-size:14px;font-weight:bold}.active,a:hover,.bio a,.text a{color:#00847f}.students{border:1px solid #137875;padding:10px 16px;border-radius:5px;color:#066864}#menu{display:none}.dark,footer{background:#091e34;color:white}.dark{background:radial-gradient(ellipse at 77% 54%,#10415a,transparent 53%),#081d34}.hero{display:grid;grid-template-columns:54% 46%;align-items:center;min-height:520px;padding:28px 0}.hero img{width:100%}small{font:bold 12px Arial;letter-spacing:2.1px;text-transform:uppercase;color:#007570}.dark small{color:#66e2d1}small:before{content:'';display:inline-block;width:30px;height:2px;background:currentColor;vertical-align:middle;margin-right:13px}h1,h2{font:normal clamp(40px,5.6vw,80px)/1.1 Georgia;letter-spacing:-.045em;margin:20px 0}.hero p{max-width:525px;color:#c4d5e4;font-size:clamp(17px,1.4vw,20px)}.actions{margin-top:34px}.btn,button{display:inline-block;background:#5de0cc;color:#062336;padding:14px 22px;border:0;border-radius:5px;font:bold 14px Arial;cursor:pointer}.btn:hover,button:hover{background:#99f3e5;color:#062336}.pad{padding:60px 0}h2{font-size:clamp(34px,3.5vw,48px);margin:12px 0 32px}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-bottom:48px}.cards a,.bio,form,article{background:white;border:1px solid #d9e3eb;border-radius:8px;padding:28px;color:#486074}.cards a:hover{border-color:#00847f}.cards span{float:right;font-size:21px}.cards small:before{display:none}h3{font-size:23px;line-height:1.25;letter-spacing:-.65px;color:#102944;margin:22px 0 10px}.bio img{width:88px;border-radius:50%}.bio h3{margin:0 0 6px}footer .wrap{padding:34px 0;flex-wrap:wrap}footer b{margin-right:auto}.text{max-width:850px}.text h3,#results h4{font:32px Georgia;color:#007570;margin-top:44px}.text h4,.text h5{margin:14px 0 4px}.text p{margin:5px 0 15px}#results p,section h3{border-bottom:1px solid #d4dfe7;padding:14px 0}input{display:block;width:100%;padding:15px;border:1px solid #9eb2bf;border-radius:4px;font:inherit}form{max-width:480px;margin:36px auto}article{margin-bottom:18px}
+@media(max-width:1000px){#menu{display:block;padding:10px}nav{display:none}nav.open{display:grid;position:absolute;top:76px;left:0;right:0;background:white;padding:24px 6%;gap:18px;z-index:1}.cards{grid-template-columns:1fr}.hero{min-height:430px}.actions{gap:15px;flex-wrap:wrap}}
+@media(max-width:740px){.hero{display:block;padding:50px 0 10px}.hero img{display:block;max-width:380px;margin:18px auto 0}.brand{font-size:18px;gap:5px}.brand svg{width:34px}.pad{padding:38px 0}.bio,footer .wrap{gap:14px}.bio{padding:16px}.bio img{width:60px}footer b{width:100%}.actions{font-size:13px}.btn{padding:14px}small{font-size:10px}h1{font-size:11vw}.text{overflow-wrap:anywhere}}
+.cards span{transform:rotate(-45deg)}
 
-<head>
-	<!--
-	 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2581576402043229"
-     crossorigin="anonymous"></script>
-	-->
-	
-  <meta charset="utf-8">
-  <meta content="width=device-width, initial-scale=1.0" name="viewport">
-	<head>			
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-11XE3DN1GS"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
+header{position:sticky;top:0;z-index:5}html{scroll-padding-top:85px}section.wrap{border-top:1px solid #ccdce2}.blank{min-height:36vh}summary{cursor:pointer;font-weight:bold;font-size:19px;padding:17px 0;color:#12505b}details{border-bottom:1px solid #cedfe6}details img{max-width:100%;height:auto}details[open]{padding-bottom:25px}details[open] summary{color:#007570}#papers{max-width:920px}#results h4{font-size:25px}.downloads{display:flex;gap:25px;flex-wrap:wrap}#more{margin-top:18px}[hidden]{display:none!important}#resume,#micro{overflow-wrap:anywhere}body:after{content:none}footer{margin-bottom:0}.blank:target{border-top:4px solid #00847f;background:#edf6f6}
 
-  gtag('config', 'G-11XE3DN1GS');
-</script>
-  <title>Musaddiq Al Ali</title>
-		
-  <!--
-   <meta name="description" content="Personal portfolio site for Musaddiq Al Ali.">
-  <meta name="keywords" content="Topology optimization, Materials Science, Machine Learning, Resume, AI Engineer, Software Engineer, Musaddiq Al Ali">
-  <meta name="robots" content="index, follow">
--->
-<title>Musaddiq Al Ali | Associate Professor | The University of Osaka</title>
-
-<meta name="description"
-content="Official website of Musaddiq Al Ali, Associate Professor at The University of Osaka. Research in Computational Mechanics, Topology Optimization, Electromagnetism, AI Driven Engineering Design, and Advanced Manufacturing.">
-
-<meta name="keywords"
-content="Musaddiq Al Ali, Associate Professor, The University of Osaka, Computational Mechanics, Topology Optimization, Electromagnetism, AI Engineering, Structural Optimization, Manufacturing, Mechanical Engineering">
-
-<meta name="author"
-content="Musaddiq Al Ali">
-
-<meta name="robots"
-content="index, follow">
-
-<meta property="og:title"
-content="Musaddiq Al Ali | Associate Professor | The University of Osaka">
-
-<meta property="og:description"
-content="Research in Computational Mechanics, Topology Optimization, Electromagnetism, and AI Driven Engineering Design.">
-
-<meta property="og:type"
-content="website">
-
-<meta name="twitter:card"
-content="summary_large_image">
-
-  <!-- Favicons -->
-  <link rel="apple-touch-icon" sizes="180x180" href="assets/favicons/apple-touch-icon.png">
-  <link rel="icon" type="image/png" sizes="32x32" href="assets/favicons/favicon-32x32.png">
-  <link rel="icon" type="image/png" sizes="16x16" href="assets/favicons/favicon-16x16.png">
-  <link rel="manifest" href="assets/favicons/site.webmanifest">
-
-  <!-- Google Fonts -->
-  <link href="https://fonts.googleapis.com/css?family=Open+Sans:300,300i,400,400i,600,600i,700,700i|Raleway:300,300i,400,400i,500,500i,600,600i,700,700i|Poppins:300,300i,400,400i,500,500i,600,600i,700,700i" rel="stylesheet">
-
-  <!-- Vendor CSS Files -->
-  <link href="assets/vendor/aos/aos.css" rel="stylesheet">
-  <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
-  <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
-  <link href="assets/vendor/boxicons/css/boxicons.min.css" rel="stylesheet">
-  <link href="assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
-
-  <!-- Template Main CSS File -->
-  <link href="assets/css/style.css" rel="stylesheet">
-</head>
-
-<body>
-  <!-- ======= Mobile nav  button ======= -->
-  <i class="bi bi-list mobile-nav-toggle d-xl-none"></i>
-  <!-- ======= Header ======= -->
-  <header id="header" class="d-flex flex-column justify-content-center">
-    <nav id="navbar" class="navbar nav-menu">
-      <ul>
-        <li><a href="#hero" class="nav-link scrollto active"><i class="bx bx-home"></i> <span>Home</span></a></li>
-        <li><a href="#about" class="nav-link scrollto"><i class="bx bx-user"></i> <span>About</span></a></li>
-        <li><a href="#resume" class="nav-link scrollto"><i class="bx bx-file-blank"></i> <span>Resume</span></a></li>
-        <li><a href="#projects" class="nav-link scrollto"><i class="bx bx-folder"></i> <span>Publications</span></a></li>
-      </ul>
-    </nav><!-- .nav-menu -->
-  </header><!-- End Header -->
-
-  <!-- ======= Animation Section ======= -->
-  <section id="hero" class="d-flex flex-column justify-content-center">
-    <div class="container" data-aos="zoom-in" data-aos-delay="120">
-      <h1>Musaddiq Al Ali</h1>
-		<br>
-		<p>Associate Professor | The University of Osaka</p>
-		</br>
-        <p>I'm a <span class="typed" data-typed-items=" Multidisciplinary engineer, Additive manufacturing specialist, Topology optimization specialist, Machine learning Engineer, Electromagnetism engineer,  Laser physicist ">Laser </span><span class="typed-cursor" aria-hidden="true"></span></p>
-     <div class="social-links">
-	  <br>    </br>
-        <a href="https://www.linkedin.com/in/musaddiq-a-525377153/" target="_blank" class="linkedin"><i class="bx bxl-linkedin"></i></a>
-        <a href="https://github.com/musaddiqalali" target="_blank" class="github"><i class="bx bxl-github"></i></a>
-        <a href="mailto:alali@syd.mech.eng.osaka-u.ac.jp" target="_blank" class="mail"><i class="bx bx-mail-send"></i></a>
-		<a href="https://orcid.org/0000-0001-8791-2122" target="_blank" class="orcid" title="ORCID"><i class="bx bxl-orcid"></i>ORCID</a>
-	 
-<!--<a href="https://www.researchgate.net/profile/Musaddiq-Al-Ali-2?ev=hdr_xprf" target="_blank" class="orcid" title="ORCID"><i class="bx bxl-orcid"></i>豊田工業大学</a> -->
-
-      </div>
-    </div>
-  </section> <!-- End Animation -->
-
-  <main id="main">
-    <!-- ======= About Section ======= -->
-    <section id="about" class="about pb-0">
-      <div class="container" data-aos="fade-up">
-        <div class="section-title">
-          <h2>About</h2>
-        </div>
-        <div class="row">
-          <div class="col-lg-2 col-xs-12">
-            <img src="assets/img/profile.png" class="img-fluid" alt="">
-          </div>
-          <div class="col-lg-10 col-xs-12">
-          <p>Research Interests: Multiphysics Design, Parametric Optimization, and Non-Parametric Optimization.
-  </p>
-          </div>
-        </div>
-      </div>
-    </section> <!-- End About Section -->
-
- <!-- ======= Resume Section ======= -->
-    <section id="resume" class="resume pb-0 pt-3">
-      <div class="container aos-init aos-animate" data-aos="fade-up">
-        <div class="section-title">
-          <h2>Resume</h2>
-        </div>
-        <div class="row">
-          <div class="col-lg-6">
-            <h3 class="resume-title">Education</h3>
-            <div class="resume-item">
-              <h4>Ph.D. Mechanical Engineering</h4>
-          
-              <p class="mb-0"><em>Hiroshima University</em></p>
-              <p class="mb-0">Focus - Orthopedic designs &amp; Topology optimization</p>
-                         </div>
-            <div class="resume-item">
-              <h4>M.Sc. Laser Physics</h4>
-             
-              <p class="mb-0"><em>Baghdad University</em></p>
-              <p class="mb-0">Focus - Laser matter interaction, Nanocomposites, Tribology </p>
-             </div>
-			  <div class="resume-item">
-              <h4>M.Sc. Mechanical Engineering</h4>
-              
-              <p class="mb-0"><em>Baghdad University</em></p>
-              <p class="mb-0">Focus - Hybrid laminated composite shells, Metaheuristic optimization (GA, and PSO), Vibration </p>
-             </div>
-		 <div class="resume-item">
-              <h4>B.Sc. Mechanical Engineering</h4>
-             
-              <p class="mb-0"><em>Baghdad University</em></p>
-                        </div>	  
-             
-   
-            <h3 class="resume-title">Academic Experience</h3>
-			     <div class="resume-item">
-              <h4>Specially Appointed Associate Professor </h4>
-              <h5>January 2026 - present</h5>
-              <p><em>The University of Osaka, Suita city, Japan</em></p>
-              <ul>
-                <li>Investigating thermofluidic topology optimization, data driven multiphysics digital twins, and data driven topology optimization.</li>
-                </ul>
-					   </div>
-            <div class="resume-item">
-              <h4>Research Scientist </h4>
-              <h5>May 2025 - >December 2025</h5>
-              <p><em>Toyota Technological Institute, Nagoya, Japan</em></p>
-              <ul>
-                <li>Exploring next-generation digital development frameworks through integrated simulation and experimental validation, with a primary focus on the design, numerical modeling, and testing of flexible thermoelectric generators. The research emphasizes data driven digital workflows that couple virtual prototyping with physical evaluation to enable high efficiency, adaptable, and lightweight energy harvesting systems for emerging smart mobility and electronic applications. </li>
-               
-			  </ul>
-            </div>
-        
-            <div class="resume-item">
-              <h4>Commissioned Scientist </h4>
-              <h5>December 2023 - >December 2024</h5>
-              <p><em>Toyota Technological Institute, Nagoya, Japan</em></p>
-              <ul>
-                <li>Exploring groundbreaking research within the field of smart vehicle technologies, specifically concentrating on the additive manufacturing of multifunctional ultralightweight structures. Specializing in the development of inventive porous plates and shells, with a particular emphasis on crafting novel thermal solutions and low electromagnetic interference devices tailored for light weight self-driving vehicles. </li>
-                </ul>
-            </div>
-			<div class="resume-item">
-             <h4>Post Doctor researcher</h4>
-              <h5>December 2020 - November 2023</h5>
-              <p><em>Toyota Technological Institute, Nagoya, Japan</em></p>
-              <ul>
-                <li>Building tools for designing additively manufacturable metamaterials.</li>
-                <li>Multiphysics and Multiscale topology optimization of super multi-function structures.</li>
-		<li>Multiscale topology optimization design of porous structures.</li>
-		   </ul>
-            </div>
-
-    
-                      </ul>
-            </div>
-          </div>
-          <div class="col-lg-6">
-            <h3 class="resume-title">Enterprise Professional Experiences</h3>
-            <div class="resume-item">
-  <h4>Mitsubishi Motors Corporation – Japan</h4>
-  <h5>2024 – 2026</h5>
-  <p><em>Hybrid Vehicle R&D Engineer</em></p>
-  <ul>
-    <li>
+.project-intro{font-size:17px;color:#486074;max-width:850px;margin:-12px 0 30px}
+.programme-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;margin:28px 0 42px}
+.programme-card{display:flex;flex-direction:column;min-width:0;overflow:hidden;border-radius:8px;border:1px solid #d9e3eb;background:white;transition:box-shadow .2s,border-color .2s,transform .2s;color:#102944}
+.programme-card:hover,.programme-card:focus-visible{border-color:#00847f;box-shadow:0 8px 28px #10294414;transform:translateY(-3px);color:#102944}
+.programme-img{height:174px;padding:14px 14px 6px;background:white;border-bottom:1px solid #e4ebee;display:flex;align-items:center;justify-content:center}
+.programme-img img{height:100%;width:100%;object-fit:contain}
+.programme-info{padding:20px 22px 22px;flex:1;display:flex;flex-direction:column}
+.programme-info h3{margin:0 0 10px;font-size:21px;line-height:1.22;letter-spacing:-.5px}
+.programme-info p{color:#486074;font-size:15px;line-height:1.55;margin:2px 0 18px}
+.explore{color:#007570;font-size:14px;font-weight:700;display:flex;justify-content:space-between;margin-top:auto}
+.research-details{border-top:1px solid #c7d7de}
+.programme{scroll-margin-top:10px;border-bottom:1px solid #c7d7de}
+.programme summary{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:20px 0;list-style:none;font-size:19px;color:#12505b}
+.programme summary::-webkit-details-marker{display:none}
+.expand-icon{width:16px;height:16px;flex:none;position:relative}
+.expand-icon:before,.expand-icon:after{content:'';position:absolute;display:block;width:14px;height:2px;background:#007570;top:7px;left:1px}
+.expand-icon:after{transform:rotate(90deg)}
+.programme[open] .expand-icon:after{display:none}
+.programme[open] .programme-body{border:1px solid #d9e3eb;border-radius:8px;padding:28px;background:white}
+.research-intro{font-size:17px;max-width:860px;margin:0 0 18px;color:#344e65}
+.study{display:grid;grid-template-columns:1fr minmax(250px,42%);align-items:center;gap:28px;padding:26px 0;border-top:1px solid #e1e8ec}
+.study h4,.research-evidence h4,.collaboration h4{color:#102944;font-size:20px;line-height:1.25;margin:0 0 10px;letter-spacing:-.3px}
+.study p,.research-evidence p,.collaboration p{margin:0;color:#40586a;font-size:15px;line-height:1.65}
+.study figure{margin:0;min-width:0;border:1px solid #d9e3eb;border-radius:5px;overflow:hidden}
+.study figure img{display:block;width:100%;height:auto}
+.study figcaption{background:#edf3f5;padding:9px 12px;color:#486074;font-size:12px;line-height:1.5}
+.research-evidence{border-left:3px solid #00847f;background:#f0f6f6;padding:20px 23px;margin:14px 0 22px}
+.collaboration{padding:20px 0 12px;border-top:1px solid #d9e3eb}
+.collaboration-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-bottom:18px}
+.collaboration-grid strong{display:block;margin:0 0 6px;color:#14605f;font-size:14px}
+.back-research{font-size:14px;color:#007570;font-weight:bold;display:inline-block;margin-top:16px}
+a:focus-visible,summary:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid #009c91;outline-offset:4px}
+@media(max-width:1050px){.programme-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:690px){.programme-grid,.study,.collaboration-grid{grid-template-columns:1fr}.programme-card:hover{transform:none}.programme-img{height:200px}.programme[open] .programme-body{padding:17px}.study{gap:14px}.programme summary{font-size:17px}.project-intro{font-size:16px}}
+</style><body>
+<header><div class="wrap"><a class="brand" href="#home"><svg fill="none" height="38" stroke-width="5" viewbox="0 0 44 38" width="44"><path d="M3 33L18 5L33 33" stroke="#102944"></path><path d="M14 33L28 7L42 33" stroke="#008882"></path></svg>Musaddiq Al Ali</a><button aria-expanded="false" id="menu">Menu ☰</button><nav><a class="active index" href="#home">Home</a><a class="profile" href="#profile">Profile</a><a class="projects" href="#projects">Projects</a><a class="publications" href="#publications">Publications</a><a class="lectures" href="#lectures">Lectures</a><a class="students" href="#students">Student Projects</a></nav></div></header><main><div class="dark" id="home"><div class="wrap hero"><div><small>Associate Professor   /   Japan</small><h1>Musaddiq Al Ali</h1><p>I use computational mechanics and topology optimisation to design lighter structures, control heat flow and develop materials for additive manufacturing.</p><div class="actions"><a class="btn" href="#projects">Explore projects →</a><a href="#publications">Publications →</a></div></div><img alt="Illustrative computational mesh of an interwoven tubular structure" src="mesh.svg"/></div></div>
+<div class="wrap pad"><small>Research areas</small><h2>Engineering across scales</h2><div class="cards"><a href="#computational"><small>01 <span>→</span></small><h3>Topology optimisation</h3>Original algorithms for efficient structural design and physics-based optimisation.</a><a href="#responsive"><small>02 <span>→</span></small><h3>Multiphysics design</h3>Coupled mechanical, thermal, moisture and electromagnetic design.</a><a href="#manufacturing"><small>03 <span>→</span></small><h3>Additive manufacturing</h3>Material architecture, crystal orientation and manufacturing-aware structures.</a></div><div class="bio"><img alt="Musaddiq Al Ali" src="assets/img/profile.png"/><div><h3>Musaddiq Al Ali, PhD</h3><a href="#profile">Academic profile and experience →</a></div></div></div><section class="wrap pad" id="profile"><small>Background</small><h2>Academic profile</h2><section class="resume pb-0 pt-3" id="resume">
+<div>
+<div>
+</div>
+<div>
+<div>
+<details><summary>Education</summary></details>
+<div>
+<h4>Ph.D. Mechanical Engineering</h4>
+<p><em>Hiroshima University</em></p>
+<p>Focus - Orthopedic designs &amp; Topology optimization</p>
+</div>
+<div>
+<h4>M.Sc. Laser Physics</h4>
+<p><em>Baghdad University</em></p>
+<p>Focus - Laser matter interaction, Nanocomposites, Tribology </p>
+</div>
+<div>
+<h4>M.Sc. Mechanical Engineering</h4>
+<p><em>Baghdad University</em></p>
+<p>Focus - Hybrid laminated composite shells, Metaheuristic optimization (GA, and PSO), Vibration </p>
+</div>
+<div>
+<h4>B.Sc. Mechanical Engineering</h4>
+<p><em>Baghdad University</em></p>
+</div>
+<details><summary>Academic Experience</summary></details>
+<div>
+<h4>Specially Appointed Associate Professor </h4>
+<h5>January 2026 - present</h5>
+<p><em>Japan</em></p>
+<ul>
+<li>Investigating thermofluidic topology optimization, data driven multiphysics digital twins, and data driven topology optimization.</li>
+</ul>
+</div>
+<div>
+<h4>Research Scientist </h4>
+<h5>May 2025 - December 2025</h5>
+<p><em>Toyota Technological Institute, Nagoya, Japan</em></p>
+<ul>
+<li>Exploring next-generation digital development frameworks through integrated simulation and experimental validation, with a primary focus on the design, numerical modeling, and testing of flexible thermoelectric generators. The research emphasizes data driven digital workflows that couple virtual prototyping with physical evaluation to enable high efficiency, adaptable, and lightweight energy harvesting systems for emerging smart mobility and electronic applications. </li>
+</ul>
+</div>
+<div>
+<h4>Commissioned Scientist </h4>
+<h5>December 2023 - December 2024</h5>
+<p><em>Toyota Technological Institute, Nagoya, Japan</em></p>
+<ul>
+<li>Exploring groundbreaking research within the field of smart vehicle technologies, specifically concentrating on the additive manufacturing of multifunctional ultralightweight structures. Specializing in the development of inventive porous plates and shells, with a particular emphasis on crafting novel thermal solutions and low electromagnetic interference devices tailored for light weight self-driving vehicles. </li>
+</ul>
+</div>
+<div>
+<h4>Post Doctor researcher</h4>
+<h5>December 2020 - November 2023</h5>
+<p><em>Toyota Technological Institute, Nagoya, Japan</em></p>
+<ul>
+<li>Building tools for designing additively manufacturable metamaterials.</li>
+<li>Multiphysics and Multiscale topology optimization of super multi-function structures.</li>
+<li>Multiscale topology optimization design of porous structures.</li>
+</ul>
+</div>
+</div>
+</div>
+<div>
+<details><summary>Enterprise Professional Experiences</summary></details>
+<div>
+<h4>Mitsubishi Motors Corporation – Japan</h4>
+<h5>2024 – 2026</h5>
+<p><em>Hybrid Vehicle R&amp;D Engineer</em></p>
+<ul>
+<li>
       Conducted research and development activities for next-generation hybrid vehicle systems, focusing on system integration, performance optimisation, and energy efficiency improvement.
     </li>
-    <li>
+<li>
       Contributed to the design, analysis, and validation of hybrid powertrain components, including electric drive systems, energy management strategies, and thermal performance evaluation.
     </li>
-    <li>
+<li>
       Collaborated closely with multidisciplinary teams across mechanical, electrical, and control engineering domains to support prototype development, testing, and data-driven performance assessment.
     </li>
-    <li>
+<li>
       Supported experimental evaluation and simulation-based verification of hybrid vehicle technologies under real-world operating conditions.
     </li>
-  </ul>
+</ul>
 </div>
-
-			
-			<div class="resume-item">
-  <h4>SHARP Corporation – Japan</h4>
-  <h5>2018 – 2020</h5>
-  <p><em>Integration R&D Engineer (Wireless Communication Systems)</em></p>
-  <ul>
-    <li>
+<div>
+<h4>SHARP Corporation – Japan</h4>
+<h5>2018 – 2020</h5>
+<p><em>Integration R&amp;D Engineer (Wireless Communication Systems)</em></p>
+<ul>
+<li>
       Conducted research and development on advanced wireless communication systems, including 5G cellular, Wi-Fi, Bluetooth, and GPS technologies for consumer and portable devices.
     </li>
-    <li>
+<li>
       Played a key role in system integration, validation, and performance optimisation of multi-radio communication modules, covering both hardware and software aspects.
     </li>
-    <li>
+<li>
       Contributed to the development and verification of the first 5G communication device in Japan, in close collaboration with NTT.
     </li>
-    <li>
+<li>
       Designed and implemented automated RF measurement and validation workflows, supporting prototype evaluation, system debugging, and regulatory compliance testing.
     </li>
-  </ul>
+</ul>
 </div>
-
-			
-            <h3 class="resume-title">Awards</h3>
-            <div class="resume-item">
-              <h4>MEXT scholarship, Japan Ministry of Education, Culture, Sports, Science, and Technology. </h4>
-              <h5>2015</h5>
-              <ul>
-                <li>I was awarded the MEXT scholarship, funded by the Japan Ministry of Education, Culture, Sports, Science, and Technology, which covered the complete cost of university tuition and living. This prestigious scholarship recognizes outstanding international students who demonstrate exceptional academic excellence, research potential, leadership qualities, and a strong commitment to fostering international understanding.</li>
-                </ul>
-            </div>
-            <div class="resume-item">
-              <h4>Best paper award in the 6th Australian Asian rotorcraft forum  </h4>
-              <h5>2017</h5>
-              <ul>
-                <li>I received  the best paper award at the 6th Australian-Asian Rotorcraft Forum in 2017 that is held in Japan for my paper titled "Design light weight emergency cot with enhanced spinal immobilization capability" I received this award for innovative research and design aimed at creating affordable and enhanced emergency medical equipment, specifically focusing on improving emergency cots to secure patients with spinal injuries for transportation via helicopter ambulances. </li>
-				</ul>
-            </div>
-			<div class="resume-item">
-              <h4>Best presentation award, the International Conference on Industrial Application Engineering  </h4>
-              <h5>2018</h5>
-              <ul>
-                <li>I was honored to receive the best presentation award at the International Conference on Industrial Application Engineering in 2018 for showcasing my pioneering work in designing a piezoelectric tweezer for endoscopic surgery. This innovative conceptual design, fully developed using the novel approach of multiphysics topology optimization, represents a significant advancement in surgical instrumentation, promising improved precision, and efficiency in endoscopic procedures. </li>
-				</ul>
-		</div>	
-		  <div class="resume-item">
-              <h4> Altair Enlighten Award for the future of automotive light-weighting  </h4>
-              <h5>2018</h5>
-              <ul>
-                <li>Representing Hiroshima University, I had the honor of receiving a recognition award certificate from Altair Enlighten for the future of automotive light weighting. This certificate reflects my selection as a finalist for the distinguished award, underscoring the significance of the project's contributions to advancing lightweight solutions in automotive engineering. </li>
-				</ul>
-		</div>	
-		  <div class="resume-item">
-              <h4>Outstanding research recognition, International Conference on Intelligent Systems and Image Processing</h4>
-              <h5>2018</h5>
-              <ul>
-                <li>I humbly accepted the outstanding research recognition, a symbol of dedication and impactful contributions. My award was for my work in the fields of machine learning and computer-aided design. </li>
-				</ul>
-            </div>
-		    <div class="resume-item">
-              <h4>Grant for research excellence from Toyota foundation: commemorating the 40th anniversary of Toyota technological institute </h4>
-              <h5>2021</h5>
-              <ul>
-                <li>I was awarded the research grant of the 40th anniversary of Toyota Technological Institute in 2021, and Professor Dr. Shimoda and I embarked on groundbreaking research endeavors. this grant, amounting to 10 million yen, enabled us to delve into the realm of designing porous metamaterials with anisotropic heat conductivity. Notably, our collaborative efforts led to the development of a pioneering design methodology for such materials, marking a significant milestone in the field. Subsequently, our research findings were validated by an independent research group in China which published the experimental result in nature communications, further affirming the novelty and impact of our contributions to the scientific community.</li>
-				</ul>
-            </div>
-				<div class="resume-item">
-              <h4>Grant for research from the Japanese Society for Promotion Science </h4>
-              <h5>2021</h5>
-              <ul>
-                <li>At Toyota Technological Institute, under the leadership of Professor Dr. Shimoda and myself as co-investigator, we were awarded a 4.1-million-yen grant from the Japanese society for the promotion of science for our project on developing a multi-scale shape and topology optimization method for ultra-lightweight metamorphic structures. </li>
-				</ul>	
-	      </div>
-		  
-		  <div class="resume-item">
-              <h4> Certificate of appreciation from the Society of Photo-optical Instrumentation Engineers  </h4>
-              <h5>2022</h5>
-              <ul>
-                <li> I was honored to receive a certificate of appreciation from the Society of Photo-optical Instrumentation Engineers (SPIE) for my contributions to the editorial office of the optical engineering journal, a prestigious publication within the SPIE community. This certificate acknowledges my dedicated efforts and valuable contributions to the advancement of optical engineering and scientific dissemination through my activities with the journal's editorial team. It underscores the significance of collaboration and commitment to excellence in fostering innovation and knowledge dissemination within the field of optical instrumentation and engineering. </li>
-				</ul>	
-	      </div>
-		   <div class="resume-item">
-              <h4> Grant for research from Japan Keirin auto-race foundation  </h4>
-              <h5>2023</h5>
-              <ul>
-                <li> At Toyota Technological Institute, under the leadership of Professor Dr. Shimoda and myself as co-investigator, we were awarded a 5-million-yen grant from the Japan Keirin auto-race foundation for our project on developing a shape and topology optimization method for ultra-lightweight porous structures. </li>
-				</ul>	
-	      </div>
-
- <div class="resume-item">
-              <h4> Altair certificate of achievement for innovation in light weighting</h4>
-              <h5>2023</h5>
-              <ul>
-                <li> On behalf of Toyota Technological Institute, I had the privilege of being awarded a recognition award certificate by Altair Enlighten for pioneering advancements in the future of automotive light weighting. Our innovative approach, featuring the utilization of additively manufactured porous shells, garnered recognition for its potential to revolutionize automotive engineering.</li>
-				</ul>	
-	      </div>
-		  
-		  
-			<h3 class="resume-title">ACADEMIC ACTIVITIES</h3>
-            <div class="resume-item">
-              <h4>CONFERENCES </h4>
-              <h5>2017</h5>
-              <ul>
-                <li>The 6th Asian/Australian Rotorcraft Forum / Heli Japan</li>
-                </ul>
-		    <h5>2018</h5>
-                 <ul>
-                <li>The proceedings of the 6th International Conference on Industrial Application Engineering</li>
-                </ul>
-		    <ul>
-                <li>The Asian Congress of Structural and Multi-disciplinary Optimization</li>
-                </ul>
-		    <ul>
-                <li>The proceedings of the World Congress on Engineering</li>
-                </ul>
-		       <ul>
-                <li>Proceedings of the 6th International Conference on Intelligent Systems and Image Processing</li>
-                </ul>
-		    <h5>2019</h5>
-		  <ul>
-                <li>The proceedings of the World Congress on Engineering</li>
-                </ul>  
-		    	    
-		    <h5>2021</h5>
-		     <ul>
-                <li>14th World Congress of Structural and Multidisciplinary Optimization</li>
-                </ul>  
-		  <ul>
-                <li>第34回 計算力学講演会</li>
-                </ul>  
-		        <h5>2022</h5>
-		     <ul>
-                <li>The 15th World Congress on Computational Mechanics (WCCM-XV) and 8th Asian Pacific Congress on Computational Mechanics (APCOM-VIII)</li>
-                </ul> 
-		    <ul>
-                <li>The proceedings of the International Conference of Steel and Composite for Engineering Structures</li>
-                </ul> 
-		    <h5>2023</h5>
-		     <ul>
-                <li>The 9th Annual World Congress of Advanced Materials</li>
-                </ul> 
-		  
-		   <ul>
-			    <h5>2024</h5>
-			    <li>高い機械的信頼性と推力重量比のための3Dプリントハイブリッド固体ロケットモーターエンジングレイン設計手法におけるトポロジー最適化, 8 June 2023.</li>
-   </ul>
-				 <h5>2025</h5>
-			   <ul><li>Enhancing Thermoelectric Conversion via Structural Engineering: Ductile Ag Chalcogenide-Based Stair-Shaped FTEG, Suresh Prasanna Chandrasekar, Musaddiq Al Ali, Artoni Kevin R. Ang, Masaharu Matsunami, Tsunehiro Takeuchi, Proceedings of the 86th Autumn Meeting of the Japan Society of Applied Physics.</li>
-   </ul>
-     <ul><li>Toward Ultralightweight Porous Heat Sink Design with Low Electromagnetic Interference via Multiphysics Metaheuristic-Aided Structural Topology Optimization, Musaddiq Al Ali, Masatoshi Shimoda, Brahim Benaissa, Masakazu Kobayashi, Tsunehiro Takeuchi, Sina Ranjbar, Hanif Mohammadi, Ameer Al-Shawk, The 16th World Congress of Structural and Multidisciplinary Optimization (WCSMO-16), 19 May 2025.</li>
-   </ul>
-				 <h5>2026</h5>
-			  <ul> <li>Exploiting Topology Optimization for Additively Manufacturable Injection Mold Design, Musaddiq Al Ali, Kentaro Yaji, Asian Congress of Structural and Multidisciplinary Optimization 2026 (ACSMO 2026), 20 May 2026.</li>
-  
-    
-   </ul>
-
-
-				
-            </div>
-			<div class="resume-item">
-              <h4>STUDENT PROJECTS MENTORING </h4>
-              <h5>M.Sc. Theses</h5>
-              <ul>
-                <li>Shape and size optimization method of micro-frame structure for designing multiscale structure</li>
-                </ul>
-				<ul>
-                <li>A Lagrangian approach to optimal fiber strand placement and orientation design of CFRP shell structures</li>
-                </ul>
-				<ul>
-                <li>Concurrent shape optimization of multi-scale structure for stiffness maximization of a macrostructure</li>
-                </ul>
+<details><summary>Awards</summary></details>
+<div>
+<h4>MEXT scholarship, Japan Ministry of Education, Culture, Sports, Science, and Technology. </h4>
+<h5>2015</h5>
+<ul>
+<li>I was awarded the MEXT scholarship, funded by the Japan Ministry of Education, Culture, Sports, Science, and Technology, which covered the complete cost of university tuition and living. This prestigious scholarship recognizes outstanding international students who demonstrate exceptional academic excellence, research potential, leadership qualities, and a strong commitment to fostering international understanding.</li>
+</ul>
+</div>
+<div>
+<h4>Best paper award in the 6th Australian Asian rotorcraft forum  </h4>
+<h5>2017</h5>
+<ul>
+<li>I received  the best paper award at the 6th Australian-Asian Rotorcraft Forum in 2017 that is held in Japan for my paper titled "Design light weight emergency cot with enhanced spinal immobilization capability" I received this award for innovative research and design aimed at creating affordable and enhanced emergency medical equipment, specifically focusing on improving emergency cots to secure patients with spinal injuries for transportation via helicopter ambulances. </li>
+</ul>
+</div>
+<div>
+<h4>Best presentation award, the International Conference on Industrial Application Engineering  </h4>
+<h5>2018</h5>
+<ul>
+<li>I was honored to receive the best presentation award at the International Conference on Industrial Application Engineering in 2018 for showcasing my pioneering work in designing a piezoelectric tweezer for endoscopic surgery. This innovative conceptual design, fully developed using the novel approach of multiphysics topology optimization, represents a significant advancement in surgical instrumentation, promising improved precision, and efficiency in endoscopic procedures. </li>
+</ul>
+</div>
+<div>
+<h4> Altair Enlighten Award for the future of automotive light-weighting  </h4>
+<h5>2018</h5>
+<ul>
+<li>Representing Hiroshima University, I had the honor of receiving a recognition award certificate from Altair Enlighten for the future of automotive light weighting. This certificate reflects my selection as a finalist for the distinguished award, underscoring the significance of the project's contributions to advancing lightweight solutions in automotive engineering. </li>
+</ul>
+</div>
+<div>
+<h4>Outstanding research recognition, International Conference on Intelligent Systems and Image Processing</h4>
+<h5>2018</h5>
+<ul>
+<li>I humbly accepted the outstanding research recognition, a symbol of dedication and impactful contributions. My award was for my work in the fields of machine learning and computer-aided design. </li>
+</ul>
+</div>
+<div>
+<h4>Grant for research excellence from Toyota foundation: commemorating the 40th anniversary of Toyota technological institute </h4>
+<h5>2021</h5>
+<ul>
+<li>I was awarded the research grant of the 40th anniversary of Toyota Technological Institute in 2021, and Professor Dr. Shimoda and I embarked on groundbreaking research endeavors. this grant, amounting to 10 million yen, enabled us to delve into the realm of designing porous metamaterials with anisotropic heat conductivity. Notably, our collaborative efforts led to the development of a pioneering design methodology for such materials, marking a significant milestone in the field. Subsequently, our research findings were validated by an independent research group in China which published the experimental result in nature communications, further affirming the novelty and impact of our contributions to the scientific community.</li>
+</ul>
+</div>
+<div>
+<h4>Grant for research from the Japanese Society for Promotion Science </h4>
+<h5>2021</h5>
+<ul>
+<li>At Toyota Technological Institute, under the leadership of Professor Dr. Shimoda and myself as co-investigator, we were awarded a 4.1-million-yen grant from the Japanese society for the promotion of science for our project on developing a multi-scale shape and topology optimization method for ultra-lightweight metamorphic structures. </li>
+</ul>
+</div>
+<div>
+<h4> Certificate of appreciation from the Society of Photo-optical Instrumentation Engineers  </h4>
+<h5>2022</h5>
+<ul>
+<li> I was honored to receive a certificate of appreciation from the Society of Photo-optical Instrumentation Engineers (SPIE) for my contributions to the editorial office of the optical engineering journal, a prestigious publication within the SPIE community. This certificate acknowledges my dedicated efforts and valuable contributions to the advancement of optical engineering and scientific dissemination through my activities with the journal's editorial team. It underscores the significance of collaboration and commitment to excellence in fostering innovation and knowledge dissemination within the field of optical instrumentation and engineering. </li>
+</ul>
+</div>
+<div>
+<h4> Grant for research from Japan Keirin auto-race foundation  </h4>
+<h5>2023</h5>
+<ul>
+<li> At Toyota Technological Institute, under the leadership of Professor Dr. Shimoda and myself as co-investigator, we were awarded a 5-million-yen grant from the Japan Keirin auto-race foundation for our project on developing a shape and topology optimization method for ultra-lightweight porous structures. </li>
+</ul>
+</div>
+<div>
+<h4> Altair certificate of achievement for innovation in light weighting</h4>
+<h5>2023</h5>
+<ul>
+<li> On behalf of Toyota Technological Institute, I had the privilege of being awarded a recognition award certificate by Altair Enlighten for pioneering advancements in the future of automotive light weighting. Our innovative approach, featuring the utilization of additively manufactured porous shells, garnered recognition for its potential to revolutionize automotive engineering.</li>
+</ul>
+</div>
+<details><summary>Academic Activities</summary></details>
+<div>
+<h4>CONFERENCES </h4>
+<h5>2017</h5>
+<ul>
+<li>The 6th Asian/Australian Rotorcraft Forum / Heli Japan</li>
+</ul>
+<h5>2018</h5>
+<ul>
+<li>The proceedings of the 6th International Conference on Industrial Application Engineering</li>
+</ul>
+<ul>
+<li>The Asian Congress of Structural and Multi-disciplinary Optimization</li>
+</ul>
+<ul>
+<li>The proceedings of the World Congress on Engineering</li>
+</ul>
+<ul>
+<li>Proceedings of the 6th International Conference on Intelligent Systems and Image Processing</li>
+</ul>
+<h5>2019</h5>
+<ul>
+<li>The proceedings of the World Congress on Engineering</li>
+</ul>
+<h5>2021</h5>
+<ul>
+<li>14th World Congress of Structural and Multidisciplinary Optimization</li>
+</ul>
+<ul>
+<li>第34回 計算力学講演会</li>
+</ul>
+<h5>2022</h5>
+<ul>
+<li>The 15th World Congress on Computational Mechanics (WCCM-XV) and 8th Asian Pacific Congress on Computational Mechanics (APCOM-VIII)</li>
+</ul>
+<ul>
+<li>The proceedings of the International Conference of Steel and Composite for Engineering Structures</li>
+</ul>
+<h5>2023</h5>
+<ul>
+<li>The 9th Annual World Congress of Advanced Materials</li>
+</ul>
+<ul>
+<h5>2024</h5>
+<li>高い機械的信頼性と推力重量比のための3Dプリントハイブリッド固体ロケットモーターエンジングレイン設計手法におけるトポロジー最適化, 8 June 2023.</li>
+</ul>
+<h5>2025</h5>
+<ul><li>Enhancing Thermoelectric Conversion via Structural Engineering: Ductile Ag Chalcogenide-Based Stair-Shaped FTEG, Suresh Prasanna Chandrasekar, Musaddiq Al Ali, Artoni Kevin R. Ang, Masaharu Matsunami, Tsunehiro Takeuchi, Proceedings of the 86th Autumn Meeting of the Japan Society of Applied Physics.</li>
+</ul>
+<ul><li>Toward Ultralightweight Porous Heat Sink Design with Low Electromagnetic Interference via Multiphysics Metaheuristic-Aided Structural Topology Optimization, Musaddiq Al Ali, Masatoshi Shimoda, Brahim Benaissa, Masakazu Kobayashi, Tsunehiro Takeuchi, Sina Ranjbar, Hanif Mohammadi, Ameer Al-Shawk, The 16th World Congress of Structural and Multidisciplinary Optimization (WCSMO-16), 19 May 2025.</li>
+</ul>
+<h5>2026</h5>
+<ul> <li>Exploiting Topology Optimization for Additively Manufacturable Injection Mold Design, Musaddiq Al Ali, Kentaro Yaji, Asian Congress of Structural and Multidisciplinary Optimization 2026 (ACSMO 2026), 20 May 2026.</li>
+</ul>
+</div>
+<div>
+<h4>STUDENT PROJECTS MENTORING </h4>
+<h5>M.Sc. Theses</h5>
+<ul>
+<li>Shape and size optimization method of micro-frame structure for designing multiscale structure</li>
+</ul>
+<ul>
+<li>A Lagrangian approach to optimal fiber strand placement and orientation design of CFRP shell structures</li>
+</ul>
+<ul>
+<li>Concurrent shape optimization of multi-scale structure for stiffness maximization of a macrostructure</li>
+</ul>
 <ul> <li>Shape optimization method for strength problem in a multiscale structure considering heat conduction</li></ul>
 <ul> <li>Shape optimization methodology for multiscale structures in strength problems considering thermal conduction</li></ul>
 <ul> <li> Concurrent micro-macro shape optimization method for laminated porous shell structures aiming at maximizing natural frequencies</li></ul>
 <ul> <li> Multiscale thickness optimization method for shape design of micro-shell structures</li></ul>
-
-
-
-
-				
-				<h5>B.Sc. Theses</h5>
-              <ul>
-                <li>Micro and macro structural modeling of biological structures And its application to structural design</li>
-                </ul>
-				<ul>
-                <li>Development of an optimization method for microstructure interfaces of 3d structures composed of heterogeneous materials</li>
-                </ul>
-				<ul>
-                <li> Bone-clutching boxes for mechanical learning study on conflict-loaded control</li>
-                </ul>
-				<ul>
-                <li>A method of shape optimization for strength problems of multi-scale structures
+<h5>B.Sc. Theses</h5>
+<ul>
+<li>Micro and macro structural modeling of biological structures And its application to structural design</li>
+</ul>
+<ul>
+<li>Development of an optimization method for microstructure interfaces of 3d structures composed of heterogeneous materials</li>
+</ul>
+<ul>
+<li> Bone-clutching boxes for mechanical learning study on conflict-loaded control</li>
+</ul>
+<ul>
+<li>A method of shape optimization for strength problems of multi-scale structures
 
 </li></ul>
-					<ul> <li>Establishment of design methodology utilizing microorganism structures</li></ul>
+<ul> <li>Establishment of design methodology utilizing microorganism structures</li></ul>
 <ul> <li> Development of strain measurement method inside microstructures using CT scan and digital image correlation</li></ul>
 <ul> <li> Concurrent optimal design method for the macrostructure and microstructure of a 3D structure composed of skeletal microstructures</li></ul>
- <ul><li> Optimal curved fiber placement for carbon fiber-reinforced plastic and fabrication using a 3D printer</li></ul>
+<ul><li> Optimal curved fiber placement for carbon fiber-reinforced plastic and fabrication using a 3D printer</li></ul>
 <ul> <li>Concurrent shape optimization of out-of-plane and in-plane configurations for shell structures with the objective of frequency response control</li></ul>
 <ul> <li> Research on the control of vibration characteristics of foamed polyurethane sheets</li></ul>
-
-                </ul>
-            </div>
-			<div class="resume-item">
-              <h4>REVIEWER </h4>
-				 <h5>American Society of Mechanical Engineers (ASME)</h5>
-              <ul>
-                <li>Journal of Thermal Science and Engineering Applications</li>
-		                </ul>
-              
-				<h5>Elsevier</h5>
-              <ul>
-		      <li>Advances in Space Research </li>
-		      <li>Applied Mathematical Modelling </li>
-		      <li>Applied Soft Computing </li>
-		 <li>Applied Thermal Engineering</li>
-		      <li>Computer-Aided Design </li>
-                <li>Computers in Biology and Medicine</li>
-		 <li>Composite Structures</li>
-		       <li>Engineering Structures</li>
-		       <li>International Journal of Mechanical Sciences</li>
-		       <li>International Journal of Heat and Mass Transfer</li>
-		     <li> International Journal of Thermal Sciences</li>
-			      <li>Systems and Soft Computing</li>
-                </ul>
-               
-		
-		     
-				 </ul>
-				<h5>IEEE</h5>
-              <ul>
-                <li>Transactions on Electromagnetic Compatibility</li>
-				 </ul>
-				 <h5> Society of Photographic Instrumentation Engineers</h5>
-              <ul>
-                <li>Optical Engineering</li>
-				 </ul>
-				<h5>Springer-Nature</h5>
-              <ul>
-                <li>Structural and Multidisciplinary Optimization</li>
-		     <li> npj precision oncology </li>
-                </ul>
-				<h5>Taylor & Francis </h5>
-              <ul>
-                <li>Engineering Optimization</li>
-		     <li> Journal of Thermal Stresses </li>
-                </ul>
-				 
-				<h5>Wiley</h5>
-              <ul>
-                <li>Advanced Functional Materials</li>
-		   
-                </ul>
-				
-            </div>
-          </div>
-        </div>
-      </div>
-    </section><!-- End Resume Section -->
-
-    <!-- ======= Projects Section ======= -->
-    <section id="projects" class="project section-bg">
-      <div class="container aos-init aos-animate" data-aos="fade-up">
-        <div class="section-title">
-          <h2>Publication</h2>
-		   <h4 align="left">Peer Reviewed Journals </h4>
-		<br>
-   <P align="left">1. Majid H. Faidh-Allah, Musaddiq Al Ali. Optimal design of moderate thick laminated composite plates under static constraints using real coding genetic algorithm, Journal of Engineering, 17: pp.1591-1599, 2011.</p>
-<br>
-
-<P align="left">2. Musaddiq Al Ali, Muazez Al Ali, Akihiro Takezawa, Mitsuro Kitamura. Topology optimization and fatigue analysis of temporomandibular joint prosthesis, World Journal of Mechanics, 7: pp.323-339, 2017.</p>
-<br>
-
-<P align="left">3. Minami Fujioka, Masatoshi Shimoda, Musaddiq Al Ali. Shape optimization of periodic microstructures for stiffness maximization of a macrostructure, Composite Structures, 268: pp.113873, 2021.</p>
-<br>
-
-<P align="left">4. Minami Fujioka, Masatoshi Shimoda, Musaddiq Al Ali. Concurrent shape optimization of a multiscale structure for controlling macrostructural stiffness, Structural and Multidisciplinary Optimization, 65: pp.1-27, 2022.</p>
-<br>
-
-<P align="left">5. Musaddiq Al Ali, Masatoshi Shimoda. Toward multiphysics multiscale concurrent topology optimization for lightweight structures with high heat conductivity and high stiffness using MATLAB, Structural and Multidisciplinary Optimization, 65: pp.1-33, 2022.</p>
-<br>
-
-<P align="left">6. Musaddiq Al Ali, Masatoshi Shimoda. Investigation of concurrent multiscale topology optimization for designing lightweight macrostructure with high thermal conductivity, International Journal of Thermal Science, 176: pp.107653, 2022.</p>
-<br>
-
-<P align="left">7. Masatoshi Shimoda, Motoki Umemura, Musaddiq Al Ali, Ryosuke Tsukihara. Shape and topology optimization method for fiber placement design of CFRP plate and shell structures, Composite Structures, 309: pp.116729, 2023.</p>
-<br>
-
-<P align="left">8. Djamel Remache, Florimont Dadouaille, Solene Lhabitant, Didier Falandry, Alain Toufine, Musaddiq Al Ali, Guillaume Cohen. Numerical analysis and experimental investigation of high cycle fatigue behavior in additively manufactured Ti–6Al–4V alloy, Buildings, 13: pp.2011, 2023.</p>
-<br>
-
-<P align="left">9. Mihiro Torisaki, Masatoshi Shimoda, Musaddiq Al Ali. Shape optimization method for strength design problem of microstructures in a multiscale structure, International Journal for Numerical Methods in Engineering, 124: pp.1748-1772, 2023.</p>
-<br>
-
-<P align="left">10. Masatoshi Shimoda, Motomu Hikasa, Musaddiq Al Ali. Micropore shape optimization of porous laminated shell structures, Additive Manufacturing, 69: pp.103530, 2023.</p>
-<br>
-
-<P align="left">11. Musaddiq Al Ali, Masatoshi Shimoda. On concurrent multiscale topology optimization for porous structures under hygro-thermo-elastic multiphysics with considering evaporation, International Journal for Numerical Methods in Engineering, 124: pp.3219–3249, 2023.</p>
-<br>
-
-<P align="left">12. Musaddiq Al Ali, Masatoshi Shimoda, Brahim Benaissa, Masakazu Kobayashi. Non-parametric optimization for lightweight and high heat conductive structures under convection using metaheuristic structure binary-distribution method, Applied Thermal Engineering, 233: pp.121124, 2023.</p>
-<br>
-
-<P align="left">13. Musaddiq Al Ali, Masatoshi Shimoda. On multiphysics concurrent multiscale topology optimization for designing porous heat-activated compliant mechanism under convection for additive manufacture, Engineering Structures, 294: pp.116756, 2023.</p>
-<br>
-
-<P align="left">14. Musaddiq Al Ali, Masatoshi Shimoda. Hygrally activated displacement inverter using a multiphysics multiscale topology optimization with considering evaporation, Structural and Multidisciplinary Optimization, 66: pp.1-16, 2023.</p>
-<br>
-
-<P align="left">15. Musaddiq Al Ali, Masatoshi Shimoda. Exploring the influence of initial design domain dependencies in concurrent multiscale topology optimization for heat conductivity maximization, Computer Physics Communications, 295: pp.108968, 2024.</p>
-<br>
-
-<P align="left">16. Masatoshi Shimoda, Junpei Fujita, Musaddiq Al Ali, Ayu Kamiya. Concurrent multiscale and multimaterial optimization method for natural vibration design of porous structures, International Journal for Numerical Methods in Engineering, 14: pp.1-34, 2024.</p>
-<br>
-
-<P align="left">17. Musaddiq Al Ali, Masatoshi Shimoda, Brahim Benaissa, Masakazu Kobayashi, Tsunehiro Takeuchi, Ameer Al-Shawk, Sina Ranjbar. Metaheuristic aided structural topology optimization method for heat sink design with low electromagnetic interference, Scientific Reports, 14: pp.1-15, 2024.</p>
-<br>
-
-<P align="left">18. Motomu Hikasa, Masatoshi Shimoda, Musaddiq Al Ali. Concurrent multiscale optimization of macro and micro shapes of laminated porous shell structure, Structural and Multidisciplinary Optimization, 65: pp.1-33, 2024.</p>
-<br>
-
-<P align="left">19. Musaddiq Al Ali, Masatoshi Shimoda. Designing piezoelectric stretcher through multiphysics topology for enhanced photodynamic therapy in cancer treatment, Advances in Engineering Software, 191: pp.103621, 2024.</p>
-<br>
-
-<P align="left">20. Mihiro Torisaki, Masatoshi Shimoda, Musaddiq Al Ali. Micro shape optimization for minimizing microstructural thermal stress considering heat conduction, International Journal of Mechanical Sciences, 274: pp.109268, 2024.</p>
-<br>
-
-<P align="left">21. Brahim Benaissa, Masakazu Kobayashi, Musaddiq Al Ali, Samir Khatir, Masatoshi Shimoda. A novel exploration strategy for the YUKI algorithm for topology optimization with metaheuristic structural binary-distribution, Engineering Optimization, 57: pp.1198–1218, 2024.</p>
-<br>
-
-<P align="left">22. Musaddiq Al Ali, Masatoshi Shimoda, Marc Naguib. Toward automated structural design for controlled vibration characteristics using topology optimization and computer vision in space missions, Applied Sciences, 14: pp.1-12, 2024.</p>
-<br>
-
-<P align="left">23. Musaddiq Al Ali, Masatoshi Shimoda, Marc Naguib. Optimizing additive manufacturable structures with computer vision to enhance material efficiency and structural stability, Modelling, 5: pp.1286-1297, 2024.</p>
-<br>
-
-<P align="left">24. Rina Nagai, Masatoshi Shimoda, Musaddiq Al Ali. Optimum thickness design method for microshell structure embedded in 3D macrostructure, Finite Elements in Analysis and Design, 242: pp.104266, 2024.</p>
-<br>
-
-<P align="left">25. Benaissa Brahim, Musaddiq Al Ali, Bochra Khatir, Morteza Saadatmorad. Analyzing the effects of void characteristics on the compliance of topology optimized structures for additive manufacturing, Advances in Computational Structures, 15: pp.29–40, 2025.</p>
-<br>
-
-<P align="left">26. Musaddiq Al Ali, Masatoshi Shimoda. Multiscale topology optimization for enhanced thermal management in lightweight laser-activated porous actuators, Optimization and Engineering, 26: pp.2217–2264, 2025.</p>
-<br>
-
-<P align="left">27. Ayu Kamiya, Masatoshi Shimoda, Musaddiq Al Ali. Microstructural shape optimization method for natural vibration design of laminated porous shell structures, Composite Structures, 367: pp.119184, 2025.</p>
- <br>
-
-<P align="left">28. Musaddiq Al Ali. Toward Large Language Model-Driven Symbolic Topology Optimisation for Rapid Structural Concept Generation in Manufacturable Design, Journal of Manufacturing and Materials Processing, 10(4): pp.117, 2026. DOI: https://doi.org/10.3390/jmmp10040117</p>
-
-<br>
-
-<P align="left">29. Suresh Prasanna C., Musaddiq Al Ali, Artoni Kevin R. Ang, Masaharu Matsunami, Tsunehiro Takeuchi. Geometric decoupling of thickness and thermal gradient in wearable thermoelectric generators via a stair-shaped architecture, Chemical Engineering Journal, 539: pp.177006, 2026. DOI: https://doi.org/10.1016/j.cej.2026.177006</p>
-
-<br>
-
-
-<P align="left">30. Hiroki Kawabe, Kaito Ohtani, Yusibo Yang, Musaddiq Al Ali, Kentaro Yaji. Distortion-minimized de-homogenization for optimization of cell-size distribution in TPMS structures, Additive Manufacturing, 127: 105311, 2026. DOI: https://doi.org/10.1016/j.addma.2026.105311</p>
-
-<br>
-			
-
-
-<P align="left">31. Yusibo Yang, Shuzhi Xu, Musaddiq Al Ali, Kentaro Yaji, Kikuo Fujita. Data-driven topology design and experimental validation of hyperelastic auxetic metamaterials, Materials & Design, 271: 117247, 2026.</p>
-
-<br>
-
-<P align="left">32. Musaddiq Al Ali. Concurrent and Hierarchical Multiscale Topology Optimization of Porous Structures under Steady and Transient Hygroelastic Loading, European Journal of Mechanics - A/Solids, in press, 2026.</p>
-
-<br>
-
-			
-		     <h4 align="left">Books Chapters  </h4>
-		    <br>
-          <P align="left">1. “Chapter 18: Deep Neural Network and YUKI Algorithm for Inner Damage Characterization Based on Elastic Boundary Displacement” in “Lecture notes in Civil Engineering”, - Nasreddine Amoura, Brahim Benaissa, Musaddiq Al Ali, Samir Khatir, Springer, 2023.</p>
-		  <br>
-		  <P align="left">2. “Chapter 22: Concurrent Multiscale Hybrid Topology Optimization for Light Weight Porous Soft Robotic Hand with High Cellular Stiffness” in “Lecture notes in Civil Engineering”, Musaddiq Al Ali, Masatoshi Shimoda, Brahim Benaissa, Masakazu Kobayashi, Springer, 2023.</p>
-		  <br>
-		<P align="left">3. “Chapter 14: Exploring Concurrent Multi-materials and Multiscale Hybrid Topology Optimization for Lightweight Porous Gripping Mechanism” in “Proceedings of the International Conference of Steel and Composite for Engineering Structures”, Musaddiq Al Ali, Brahim Benaissa, Samir Khatir, Masatoshi Shimoda, Masakazu Kobayashi, Paul Vignon, Ameer Al-Shawk, and Béatrice Lay, Springer, 2024.</p>
-		  <br>
-		<P align="left"> 4. "Chapter 23: Damage tolerance in topologically optimized structures: exploring structural integrity through worst-case damage optimization", Proceedings of the international conference of steel and composite for engineering structures, Brahim Benaissa, Musaddiq Al Ali, Masakazu Kobayashi, Thanh Cuong-Le, Samir Khatir, Springer, 2024. </p>
-  <br>
-		  <h4 align="left">Books</h4>
-		    <br>
-          <P align="left">1. Musaddiq Al Ali, Fundamentals of Orthopedic Design with Non-parametric Optimization, Springer, 2024.</p>
-			 <br>
-			 <P align="left">2. Musaddiq Al Ali, Advanced techniques in porous structure design for additive manufacturing, Wiley,2025.</p>
-		  <br>
-			 <P align="left">3. Musaddiq Al Ali, Slosh Dynamics: Theory and Practice, Elsevier,2026. </p>
-		 <br>
-		</div>
-      </div>
-	  </div>
-    </section> <!-- End Projects Section -->
-		  
-
-     
-      <!-- ======= Projects Section ======= -->
-    <section id="projects" class="project section-bg">
-      <div class="container" data-aos="fade-up">
-        <div class="section-title">
-          <h2>Projects</h2>
-          <p>Here are a few links to some of my activities.</p>
-        </div>
-        <div class="row project-container" data-aos="fade-up" data-aos-delay="200">
-          <div class="col-lg-3 col-md-6 project-item">
-            <div class="project-wrap">
-              <div class="project-img-container">
-                <img style="position:absolute; top: -10%; left:0; width:100%;" src="assets/img/quantum-computing.jpg">
-              </div>
-              <div class="project-info">
-                <h4>Quantum Machine Learning Research Paper</h4>
-                <div class="project-links">
-                  <a href="assets/pdf/SS.pdf" target="_blank"><i class="bx bx-link"></i></a>
-                </div>
-              </div>
-            </div>
-          </div>
-          <div class="col-lg-3 col-md-6 project-item">
-            <div class="project-wrap">
-              <div class="project-img-container">
-                <img style="position:absolute; top:17%; left:0; width:100%;" src="assets/img/COVI.png">
-              </div>
-              <div class="project-info">
-                
-                <h4>Japan Research Profile</h4>
-                <div class="project-links">
-                  <a href="https://researchmap.jp/MusaddiqAlAli" target="_blank"><i class="bx bx-link"></i></a>
-                </div>
-              </div>
-            </div>
-          </div>
-		
-		
-          <div class="col-lg-3 col-md-6 project-item">
-            <div class="project-wrap">
-              <div class="project-img-container">
-                <img style="position:absolute; top:17%; left:0; width:100%;" src="assets/img/cant.gif">
-              </div>
-              <div class="project-info">
-                
-                <h4> Projects </h4>
-                <div class="project-links">
-                  <a href="assets/supp/assets/Sellmultiscale.html" target="_blank"><i class="bx bx-link"></i></a>
-                </div>
-              </div>
-            </div>
-          </div>
-
-
-		
-		
-	 
-              
-        
-    </section> <!-- End Projects Section -->
-
-
-  </main><!-- End #main -->
-
-
-  <footer id="footer">
-    <div class="container">
-      <h1>Musaddiq Al Ali</h1>
-         <div class="social-links">
-        <a href="https://www.linkedin.com/in/musaddiq-a-525377153/" target="_blank" class="linkedin"><i class="bx bxl-linkedin"></i></a>
-        <a href="https://github.com/musaddiqalali" target="_blank" class="github"><i class="bx bxl-github"></i></a>
-		        <a href="mailto:alali@syd.mech.eng.osaka-u.ac.jp" target="_blank" class="mail"><i class="bx bx-mail-send"></i></a>
-		 <a href="lo.html" target="_blank" class="custom-icon"><i class="bx bx-mail-send"></i></a>
-
-    
-	 </div>
-    </div>
-  </footer>
-
-  <div id="preloader"></div>
-  <a href="#" class="back-to-top d-flex align-items-center justify-content-center"><i class="bi bi-arrow-up-short"></i></a>
-
-  <!-- Vendor JS Files -->
-  <script src="assets/vendor/aos/aos.js"></script>
-  <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
-  <script src="assets/vendor/glightbox/js/glightbox.min.js"></script>
-  <script src="assets/vendor/typed.js/typed.min.js"></script>
-
- 
-  <script src="assets/js/main.js"></script>
-</body>
-
-</html>
-
-
-
-
-
-
-
-
-
-
-
-
+</div>
+<div>
+<h4>REVIEWER </h4>
+<h5>American Society of Mechanical Engineers (ASME)</h5>
+<ul>
+<li>Journal of Thermal Science and Engineering Applications</li>
+</ul>
+<h5>Elsevier</h5>
+<ul>
+<li>Advances in Space Research </li>
+<li>Applied Mathematical Modelling </li>
+<li>Applied Soft Computing </li>
+<li>Applied Thermal Engineering</li>
+<li>Computer-Aided Design </li>
+<li>Computers in Biology and Medicine</li>
+<li>Composite Structures</li>
+<li>Engineering Structures</li>
+<li>International Journal of Mechanical Sciences</li>
+<li>International Journal of Heat and Mass Transfer</li>
+<li> International Journal of Thermal Sciences</li>
+<li>Systems and Soft Computing</li>
+</ul>
+<h5>IEEE</h5>
+<ul>
+<li>Transactions on Electromagnetic Compatibility</li>
+</ul>
+<h5> Society of Photographic Instrumentation Engineers</h5>
+<ul>
+<li>Optical Engineering</li>
+</ul>
+<h5>Springer-Nature</h5>
+<ul>
+<li>Structural and Multidisciplinary Optimization</li>
+<li> npj precision oncology </li>
+</ul>
+<h5>Taylor &amp; Francis </h5>
+<ul>
+<li>Engineering Optimization</li>
+<li> Journal of Thermal Stresses </li>
+</ul>
+<h5>Wiley</h5>
+<ul>
+<li>Advanced Functional Materials</li>
+</ul>
+</div>
+</div>
+</div>
+</section></section><section class="wrap pad" id="projects"><small>Research</small><h2>Research programmes</h2><p class="project-intro">My research brings computational mechanics, multiphysics, material design and advanced manufacturing together to address demanding engineering problems. Explore the six programmes for selected work, technical directions and opportunities for joint research.</p><div class="programme-grid"><a aria-controls="thermal" class="programme-card" href="#thermal"><div class="programme-img"><img alt="Thermofluid design &amp; advanced cooling research illustration" decoding="async" loading="lazy" src="assets/research/research-25.jpg"/></div><div class="programme-info"><h3>Thermofluid design &amp; advanced cooling</h3><p>Designing cooling networks that balance heat removal, pumping power and structural integrity.</p><span class="explore">Explore research <span aria-hidden="true">→</span></span></div></a><a aria-controls="materials" class="programme-card" href="#materials"><div class="programme-img"><img alt="Architected materials &amp; multiscale mechanics research illustration" decoding="async" loading="lazy" src="assets/research/research-17.jpg"/></div><div class="programme-info"><h3>Architected materials &amp; multiscale mechanics</h3><p>Engineering stiffness, mass, heat conduction and transport through the geometry of porous materials.</p><span class="explore">Explore research <span aria-hidden="true">→</span></span></div></a><a aria-controls="manufacturing" class="programme-card" href="#manufacturing"><div class="programme-img"><img alt="Additive manufacturing &amp; crystal engineering research illustration" decoding="async" loading="lazy" src="assets/research/research-52.jpg"/></div><div class="programme-info"><h3>Additive manufacturing &amp; crystal engineering</h3><p>Integrating part geometry, anisotropic material response and laser-processing conditions.</p><span class="explore">Explore research <span aria-hidden="true">→</span></span></div></a><a aria-controls="responsive" class="programme-card" href="#responsive"><div class="programme-img"><img alt="Responsive structures &amp; coupled physics research illustration" decoding="async" loading="lazy" src="assets/research/research-7.jpg"/></div><div class="programme-info"><h3>Responsive structures &amp; coupled physics</h3><p>Designing structures that exploit temperature, moisture, elastic deformation and coupled fields.</p><span class="explore">Explore research <span aria-hidden="true">→</span></span></div></a><a aria-controls="durability" class="programme-card" href="#durability"><div class="programme-img"><img alt="Structural integrity &amp; biomechanical design research illustration" decoding="async" loading="lazy" src="assets/research/research-14.jpg"/></div><div class="programme-info"><h3>Structural integrity &amp; biomechanical design</h3><p>Developing non-parametric and successive design methods for load transfer, stress and fatigue.</p><span class="explore">Explore research <span aria-hidden="true">→</span></span></div></a><a aria-controls="computational" class="programme-card" href="#computational"><div class="programme-img"><img alt="Original optimisation methods &amp; autonomous design research illustration" decoding="async" loading="lazy" src="assets/research/research-36.jpg"/></div><div class="programme-info"><h3>Original optimisation methods &amp; autonomous design</h3><p>Developing new computational methods for physics-based structural design, from MSB to AI-assisted workflows.</p><span class="explore">Explore research <span aria-hidden="true">→</span></span></div></a></div><div aria-label="Research programme details" class="research-details"><details class="programme" id="thermal"><summary><span>Thermofluid design &amp; advanced cooling</span><span aria-hidden="true" class="expand-icon"></span></summary>
+<div class="programme-body"><p class="research-intro">I develop computational methods to design the internal flow passages of heat-management systems. The research couples fluid flow and heat transfer so that the coolant pathway follows the actual thermal requirements of a component, within the available design space.</p><div class="studies"><div class="study"><div><h4>Conformal cooling channels</h4><p>A B-spline representation describes smooth three-dimensional passages through a small set of control points. The optimisation balances a thermal objective with pressure loss and accounts for available material, wall thickness and channel separation. A numerical convergence study demonstrates a progressive reduction of the combined objective for the selected operating conditions.</p></div><figure><img alt="B-spline channel geometry and numerical convergence history." decoding="async" loading="lazy" src="assets/research/research-26.jpg"/><figcaption>B-spline channel geometry and numerical convergence history.</figcaption></figure></div><div class="study"><div><h4>Multiscale thermal architectures</h4><p>Non-parametric material distribution and concurrent multiscale optimisation create heat-conduction paths and porous internal structures. This connects component-scale heat management with the effective thermal properties of the underlying material.</p></div><figure><img alt="Concurrent design of lightweight, heat-conductive porous structures." decoding="async" loading="lazy" src="assets/research/research-20.jpg"/><figcaption>Concurrent design of lightweight, heat-conductive porous structures.</figcaption></figure></div><div class="study"><div><h4>Manufacturing-aware cooling systems</h4><p>Current research directions include injection moulds, compact electric motors and robot actuators. Cooling uniformity, pressure drop and structural durability are evaluated together. For additively manufactured cooling components, minimum wall thickness and overhang constraints become part of the design problem.</p></div><figure><img alt="Examples of conformal cooling for industrial components." decoding="async" loading="lazy" src="assets/research/research-27.jpg"/><figcaption>Examples of conformal cooling for industrial components.</figcaption></figure></div></div>
+<section class="research-evidence"><h4>Research findings and scope</h4><p>The presentation reports numerical optimisation histories and reconstructed geometries. Application-specific performance should be established against a common baseline at the same flow rate and thermal loading.</p></section>
+<section class="collaboration"><h4>Research collaboration</h4><div class="collaboration-grid"><div><strong>Potential collaborators</strong><p>Industrial thermal-management teams, mould and tooling engineers, motor and actuator developers, and additive-manufacturing specialists.</p></div><div><strong>Opportunities for joint research</strong><p>Compare an existing straight-channel or jacket design with optimised alternatives using measured operating conditions. A joint study can deliver CAD-ready concepts, temperature and pressure-drop comparisons, and a prototype validation plan.</p></div></div><a class="btn" href="mailto:alali@syd.mech.eng.osaka-u.ac.jp?subject=Research%20collaboration%20%E2%80%94%20Thermofluid%20design%20%26%20advanced%20cooling">Discuss this research →</a></section>
+<a class="back-research" href="#projects">↑ Back to research programmes</a></div></details><details class="programme" id="materials"><summary><span>Architected materials &amp; multiscale mechanics</span><span aria-hidden="true" class="expand-icon"></span></summary>
+<div class="programme-body"><p class="research-intro">Materials with periodic internal architectures provide a route to properties that can be tailored to an application. My research links the optimisation of microscopic cells to the design of macroscopic structures through homogenisation and multiscale computational mechanics.</p><div class="studies"><div class="study"><div><h4>Inverse homogenisation and unit-cell design</h4><p>The target effective property determines the cell topology. Bulk modulus, shear stiffness, stress resistance and thermal conductivity lead to different material distributions. In presentation examples, the bulk-modulus and thermal-conductivity designs attained approximately 85% and 97% of their respective theoretical bounds.</p></div><figure><img alt="Inverse-designed unit cells, STL reconstruction and manufactured specimens." decoding="async" loading="lazy" src="assets/research/research-16.jpg"/><figcaption>Inverse-designed unit cells, STL reconstruction and manufactured specimens.</figcaption></figure></div><div class="study"><div><h4>Lightweight shells and experimental verification</h4><p>Microscopic pore shape and distribution can be adjusted inside thin or laminated shells to improve the balance of stiffness and weight. The work includes numerical design, fabrication of specimens and bending tests. Additional impact, fatigue and manufacturing-tolerance studies are relevant for industrial deployment.</p></div><figure><img alt="Fabrication and bending evaluation of porous laminated shells." decoding="async" loading="lazy" src="assets/research/research-22.jpg"/><figcaption>Fabrication and bending evaluation of porous laminated shells.</figcaption></figure></div><div class="study"><div><h4>Functional architectures and reinforcement</h4><p>Porous metals are also investigated for electrochemical surface processes, where interconnected pores and field distributions influence transport and deposition. Directional designs for continuous-fibre composites follow a related principle of organising material around load paths, with fibre continuity and curvature constraints.</p></div><figure><img alt="Optimisation of reinforcement paths in fibre-reinforced composites." decoding="async" loading="lazy" src="assets/research/research-24.jpg"/><figcaption>Optimisation of reinforcement paths in fibre-reinforced composites.</figcaption></figure></div></div>
+<section class="research-evidence"><h4>Research findings and scope</h4><p>Numerical property targets, reconstructed designs and physical specimens are shown in the research presentation. The reported percentages apply to the specific unit-cell models and their theoretical bounds.</p></section>
+<section class="collaboration"><h4>Research collaboration</h4><div class="collaboration-grid"><div><strong>Potential collaborators</strong><p>Materials laboratories, precision manufacturing teams, composite engineers, architects of lightweight structures and functional porous-material developers.</p></div><div><strong>Opportunities for joint research</strong><p>Select a required property envelope and manufacturing route, design a family of candidate cells, and validate the effective stiffness, conductivity or transport characteristics through simulation and experiments.</p></div></div><a class="btn" href="mailto:alali@syd.mech.eng.osaka-u.ac.jp?subject=Research%20collaboration%20%E2%80%94%20Architected%20materials%20%26%20multiscale%20mechanics">Discuss this research →</a></section>
+<a class="back-research" href="#projects">↑ Back to research programmes</a></div></details><details class="programme" id="manufacturing"><summary><span>Additive manufacturing &amp; crystal engineering</span><span aria-hidden="true" class="expand-icon"></span></summary>
+<div class="programme-body"><p class="research-intro">Additive manufacturing changes the geometry and material properties of a component together. My research extends topology optimisation to directional material behaviour so that the arrangement of matter and its local material orientation can be designed within one computational framework.</p><div class="studies"><div class="study"><div><h4>Laser processing and directional material behaviour</h4><p>Laser powder bed fusion creates thermal histories that depend on power, scan velocity, scan direction and layer sequence. These histories influence melt-pool shape, solidification and the distribution of crystal orientations. The research connects these process-sensitive properties with mechanically efficient structures.</p></div><figure><img alt="Illustration of crystal-orientation control during LPBF scanning." decoding="async" loading="lazy" src="assets/research/research-43.jpg"/><figcaption>Illustration of crystal-orientation control during LPBF scanning.</figcaption></figure></div><div class="study"><div><h4>Coupled topology and material-orientation optimisation</h4><p>A stepped-bracket numerical study compares three fixed material orientations with a simultaneous design of topology and orientation. The design space uses a 20 × 20 × 5 hexahedral discretisation. Local orientation provides an additional means of changing the stiffness distribution and load transfer.</p></div><figure><img alt="Numerical optimisation history and final stress distribution for coupled design." decoding="async" loading="lazy" src="assets/research/research-52.jpg"/><figcaption>Numerical optimisation history and final stress distribution for coupled design.</figcaption></figure></div><div class="study"><div><h4>Stress comparison and durability</h4><p>The fixed X, Y and Z orientation cases reported approximate peak von Mises stresses of 30, 33 and 50 MPa, respectively. The coupled design reached about 20 MPa under the study conditions. Future durability investigations will need to account for crystal slip, grain-boundary compatibility, residual stresses and cyclic loading.</p></div><figure><img alt="Reported numerical peak-stress comparison for the four orientation cases." decoding="async" loading="lazy" src="assets/research/research-53.jpg"/><figcaption>Reported numerical peak-stress comparison for the four orientation cases.</figcaption></figure></div></div>
+<section class="research-evidence"><h4>Research findings and scope</h4><p>The stress values are numerical results for the illustrated bracket, not experimental fatigue-life or production-performance measurements. Achieving a prescribed orientation distribution through processing remains a validation challenge.</p></section>
+<section class="collaboration"><h4>Research collaboration</h4><div class="collaboration-grid"><div><strong>Potential collaborators</strong><p>Metal additive-manufacturing facilities, crystallography and materials-characterisation laboratories, laser-processing researchers and industrial component designers.</p></div><div><strong>Opportunities for joint research</strong><p>Connect process windows and measured texture data to anisotropic material models. Optimise a representative component and assess the resulting material orientation, dimensional fidelity and mechanical response.</p></div></div><a class="btn" href="mailto:alali@syd.mech.eng.osaka-u.ac.jp?subject=Research%20collaboration%20%E2%80%94%20Additive%20manufacturing%20%26%20crystal%20engineering">Discuss this research →</a></section>
+<a class="back-research" href="#projects">↑ Back to research programmes</a></div></details><details class="programme" id="responsive"><summary><span>Responsive structures &amp; coupled physics</span><span aria-hidden="true" class="expand-icon"></span></summary>
+<div class="programme-body"><p class="research-intro">Multiphysics optimisation allows environmental inputs to become part of a component’s function. My research investigates simultaneous design of macroscopic geometry and internal cellular architectures under interacting mechanical, thermal, moisture and electromagnetic phenomena.</p><div class="studies"><div class="study"><div><h4>Compliant mechanisms and thermal actuation</h4><p>Elastic deformation provides a route to controlled motion without conventional joints. For thermally activated structures, the design couples thermal expansion, convective heat transfer and elastic response to control displacement while retaining the required stiffness.</p></div><figure><img alt="Thermally activated compliant mechanisms and multiscale design examples." decoding="async" loading="lazy" src="assets/research/research-7.jpg"/><figcaption>Thermally activated compliant mechanisms and multiscale design examples.</figcaption></figure></div><div class="study"><div><h4>Hygroelastic structures and environmental response</h4><p>Moisture transport and hygral expansion are coupled to elasticity to investigate structures that change configuration during absorption and drying. Concurrent and hierarchical multiscale design can tailor displacement, dimensional stability and the internal distribution of material properties.</p></div><figure><img alt="Coupled moisture, thermal and elastic design research." decoding="async" loading="lazy" src="assets/research/research-58.jpg"/><figcaption>Coupled moisture, thermal and elastic design research.</figcaption></figure></div><div class="study"><div><h4>Thermal, electromagnetic and energy functions</h4><p>In compact electronic systems, a heat sink can affect electromagnetic fields as well as heat transfer. Multiphysics design supports the trade-off between cooling and electromagnetic behaviour. Wearable thermoelectric structures also motivate the coupled optimisation of heat transfer, flexibility and energy conversion.</p></div><figure><img alt="Wearable thermoelectric-generator design and prototype-stage evaluation." decoding="async" loading="lazy" src="assets/research/research-9.jpg"/><figcaption>Wearable thermoelectric-generator design and prototype-stage evaluation.</figcaption></figure></div></div>
+<section class="research-evidence"><h4>Research findings and scope</h4><p>The portfolio illustrates computational studies and prototype examples. Performance under repeated environmental cycles or a specific electronic operating condition requires dedicated validation.</p></section>
+<section class="collaboration"><h4>Research collaboration</h4><div class="collaboration-grid"><div><strong>Potential collaborators</strong><p>Smart-materials researchers, robotic mechanism developers, flexible electronics teams, energy-device researchers and environmental-testing laboratories.</p></div><div><strong>Opportunities for joint research</strong><p>Define a target displacement, thermal or moisture-response curve, or coupled-field performance requirement. Design candidate cellular mechanisms and test response, recovery and durability against representative environmental cycles.</p></div></div><a class="btn" href="mailto:alali@syd.mech.eng.osaka-u.ac.jp?subject=Research%20collaboration%20%E2%80%94%20Responsive%20structures%20%26%20coupled%20physics">Discuss this research →</a></section>
+<a class="back-research" href="#projects">↑ Back to research programmes</a></div></details><details class="programme" id="durability"><summary><span>Structural integrity &amp; biomechanical design</span><span aria-hidden="true" class="expand-icon"></span></summary>
+<div class="programme-body"><p class="research-intro">A lightweight structure must also withstand its operating loads. This research investigates how material distribution and boundary shape can be optimised for stiffness, local stress and repeated loading, with biomedical structures providing challenging examples of constrained design domains.</p><div class="studies"><div class="study"><div><h4>Geometry and patient-specific design domains</h4><p>Reconstruction of a mandibular component begins with a design domain based on anatomical geometry, attachment regions and permitted material placement. In computational models, loads, constraints and contact conditions are defined before the optimisation. This provides a general framework for geometry-specific structural design.</p></div><figure><img alt="Anatomically constrained design-domain construction for mandibular reconstruction." decoding="async" loading="lazy" src="assets/research/research-11.jpg"/><figcaption>Anatomically constrained design-domain construction for mandibular reconstruction.</figcaption></figure></div><div class="study"><div><h4>Stress and fatigue-based successive optimisation</h4><p>Comparative studies consider compliance minimisation, stress aggregation through a p-norm and successive or cascade optimisation. Changing the priority of stiffness, stress and fatigue objectives changes the resulting topology. Fatigue assessments use numerical stress histories and material-dependent fatigue models.</p></div><figure><img alt="Successive optimisation of a mandibular fixation plate with fatigue assessment." decoding="async" loading="lazy" src="assets/research/research-14.jpg"/><figcaption>Successive optimisation of a mandibular fixation plate with fatigue assessment.</figcaption></figure></div><div class="study"><div><h4>Load transfer in implant structures</h4><p>Studies of dental implants and femoral stems explore the competing requirements of implant strength and appropriate load transfer to the surrounding bone. The same design principles are relevant to industrial interfaces and supports that must carry complex local loads.</p></div><figure><img alt="Comparison of optimisation strategies for a femoral-stem model." decoding="async" loading="lazy" src="assets/research/research-15.jpg"/><figcaption>Comparison of optimisation strategies for a femoral-stem model.</figcaption></figure></div></div>
+<section class="research-evidence"><h4>Research findings and scope</h4><p>The fatigue and stress assessments are engineering-model predictions. Biomedical examples are research designs and do not establish clinical effectiveness or suitability for a particular patient.</p></section>
+<section class="collaboration"><h4>Research collaboration</h4><div class="collaboration-grid"><div><strong>Potential collaborators</strong><p>Biomechanics and medical-device research teams, experimental mechanics laboratories and engineers investigating structural reliability.</p></div><div><strong>Opportunities for joint research</strong><p>Develop a documented baseline model, compare alternative optimisation criteria and use mechanical testing and appropriate domain-specific assessment to evaluate design candidates.</p></div></div><a class="btn" href="mailto:alali@syd.mech.eng.osaka-u.ac.jp?subject=Research%20collaboration%20%E2%80%94%20Structural%20integrity%20%26%20biomechanical%20design">Discuss this research →</a></section>
+<a class="back-research" href="#projects">↑ Back to research programmes</a></div></details><details class="programme" id="computational"><summary><span>Original optimisation methods &amp; autonomous design</span><span aria-hidden="true" class="expand-icon"></span></summary>
+<div class="programme-body"><p class="research-intro">My research develops optimisation methods themselves as well as their engineering applications. The aim is to make the search for functional geometries more flexible, reproducible and compatible with physics-based analysis and practical manufacturing requirements.</p><div class="studies"><div class="study"><div><h4>Non-parametric topology and shape optimisation</h4><p>Topology optimisation discovers material distributions within prescribed domains; shape optimisation refines their boundaries. Combining the two supports the transition from raw material layouts to smoother geometries while retaining quantitative checks on the governing physical response.</p></div><figure><img alt="Integration of topology and subsequent boundary-shape optimisation." decoding="async" loading="lazy" src="assets/research/research-33.jpg"/><figcaption>Integration of topology and subsequent boundary-shape optimisation.</figcaption></figure></div><div class="study"><div><h4>Metaheuristic Structural Binary-Distribution (MSB)</h4><p>The MSB method, developed by Musaddiq Al Ali in collaboration with Masatoshi Shimoda, explores binary material distributions using multiple design candidates. Applications include lightweight structures and heat-transfer problems. Benchmarking against other algorithms and evaluating initial-design and resolution dependence are central to assessing its robustness.</p></div><figure><img alt="Original MSB research applied to lightweight, heat-conductive structures." decoding="async" loading="lazy" src="assets/research/research-36.jpg"/><figcaption>Original MSB research applied to lightweight, heat-conductive structures.</figcaption></figure></div><div class="study"><div><h4>AI-assisted generation and design verification</h4><p>The research also investigates LLM-assisted symbolic topology generation, image-to-geometry workflows and data-driven auxetic materials. Generative methods can help propose candidates from requirements or image information. Connectivity, volume, feasibility and finite-element performance must then be evaluated explicitly.</p></div><figure><img alt="LLM-assisted symbolic topology optimisation research workflow." decoding="async" loading="lazy" src="assets/research/research-40.jpg"/><figcaption>LLM-assisted symbolic topology optimisation research workflow.</figcaption></figure></div></div>
+<section class="research-evidence"><h4>Research findings and scope</h4><p>The portfolio includes MSB research, proposed AI-assisted workflows and data-driven metamaterial studies. AI-generated shapes require independent numerical and experimental performance checks.</p></section>
+<section class="collaboration"><h4>Research collaboration</h4><div class="collaboration-grid"><div><strong>Potential collaborators</strong><p>Computational mechanics researchers, engineering-software developers, applied AI researchers, industrial simulation teams and advanced-manufacturing laboratories.</p></div><div><strong>Opportunities for joint research</strong><p>Benchmark alternative search methods on a shared engineering problem, develop traceable analysis and optimisation pipelines, and assess computing cost, robustness, manufacturability and performance.</p></div></div><a class="btn" href="mailto:alali@syd.mech.eng.osaka-u.ac.jp?subject=Research%20collaboration%20%E2%80%94%20Original%20optimisation%20methods%20%26%20autonomous%20design">Discuss this research →</a></section>
+<a class="back-research" href="#projects">↑ Back to research programmes</a></div></details></div></section><section class="wrap pad" id="publications"><small>Research output</small><h2>Publications</h2><div id="papers"><input aria-label="Search publications" placeholder="Search by topic, author or year" type="search"/><div id="results"><h4>Peer-reviewed journals</h4><p>1. Majid H. Faidh-Allah, Musaddiq Al Ali. Optimal design of moderate thick laminated composite plates under static constraints using real coding genetic algorithm, Journal of Engineering, 17: pp.1591-1599, 2011.</p><p>2. Musaddiq Al Ali, Muazez Al Ali, Akihiro Takezawa, Mitsuro Kitamura. Topology optimization and fatigue analysis of temporomandibular joint prosthesis, World Journal of Mechanics, 7: pp.323-339, 2017.</p><p>3. Minami Fujioka, Masatoshi Shimoda, Musaddiq Al Ali. Shape optimization of periodic microstructures for stiffness maximization of a macrostructure, Composite Structures, 268: pp.113873, 2021.</p><p>4. Minami Fujioka, Masatoshi Shimoda, Musaddiq Al Ali. Concurrent shape optimization of a multiscale structure for controlling macrostructural stiffness, Structural and Multidisciplinary Optimization, 65: pp.1-27, 2022.</p><p>5. Musaddiq Al Ali, Masatoshi Shimoda. Toward multiphysics multiscale concurrent topology optimization for lightweight structures with high heat conductivity and high stiffness using MATLAB, Structural and Multidisciplinary Optimization, 65: pp.1-33, 2022.</p><p>6. Musaddiq Al Ali, Masatoshi Shimoda. Investigation of concurrent multiscale topology optimization for designing lightweight macrostructure with high thermal conductivity, International Journal of Thermal Science, 176: pp.107653, 2022.</p><p>7. Masatoshi Shimoda, Motoki Umemura, Musaddiq Al Ali, Ryosuke Tsukihara. Shape and topology optimization method for fiber placement design of CFRP plate and shell structures, Composite Structures, 309: pp.116729, 2023.</p><p>8. Djamel Remache, Florimont Dadouaille, Solene Lhabitant, Didier Falandry, Alain Toufine, Musaddiq Al Ali, Guillaume Cohen. Numerical analysis and experimental investigation of high cycle fatigue behavior in additively manufactured Ti–6Al–4V alloy, Buildings, 13: pp.2011, 2023.</p><p>9. Mihiro Torisaki, Masatoshi Shimoda, Musaddiq Al Ali. Shape optimization method for strength design problem of microstructures in a multiscale structure, International Journal for Numerical Methods in Engineering, 124: pp.1748-1772, 2023.</p><p>10. Masatoshi Shimoda, Motomu Hikasa, Musaddiq Al Ali. Micropore shape optimization of porous laminated shell structures, Additive Manufacturing, 69: pp.103530, 2023.</p><p>11. Musaddiq Al Ali, Masatoshi Shimoda. On concurrent multiscale topology optimization for porous structures under hygro-thermo-elastic multiphysics with considering evaporation, International Journal for Numerical Methods in Engineering, 124: pp.3219–3249, 2023.</p><p>12. Musaddiq Al Ali, Masatoshi Shimoda, Brahim Benaissa, Masakazu Kobayashi. Non-parametric optimization for lightweight and high heat conductive structures under convection using metaheuristic structure binary-distribution method, Applied Thermal Engineering, 233: pp.121124, 2023.</p><p>13. Musaddiq Al Ali, Masatoshi Shimoda. On multiphysics concurrent multiscale topology optimization for designing porous heat-activated compliant mechanism under convection for additive manufacture, Engineering Structures, 294: pp.116756, 2023.</p><p>14. Musaddiq Al Ali, Masatoshi Shimoda. Hygrally activated displacement inverter using a multiphysics multiscale topology optimization with considering evaporation, Structural and Multidisciplinary Optimization, 66: pp.1-16, 2023.</p><p>15. Musaddiq Al Ali, Masatoshi Shimoda. Exploring the influence of initial design domain dependencies in concurrent multiscale topology optimization for heat conductivity maximization, Computer Physics Communications, 295: pp.108968, 2024.</p><p>16. Masatoshi Shimoda, Junpei Fujita, Musaddiq Al Ali, Ayu Kamiya. Concurrent multiscale and multimaterial optimization method for natural vibration design of porous structures, International Journal for Numerical Methods in Engineering, 14: pp.1-34, 2024.</p><p>17. Musaddiq Al Ali, Masatoshi Shimoda, Brahim Benaissa, Masakazu Kobayashi, Tsunehiro Takeuchi, Ameer Al-Shawk, Sina Ranjbar. Metaheuristic aided structural topology optimization method for heat sink design with low electromagnetic interference, Scientific Reports, 14: pp.1-15, 2024.</p><p>18. Motomu Hikasa, Masatoshi Shimoda, Musaddiq Al Ali. Concurrent multiscale optimization of macro and micro shapes of laminated porous shell structure, Structural and Multidisciplinary Optimization, 65: pp.1-33, 2024.</p><p>19. Musaddiq Al Ali, Masatoshi Shimoda. Designing piezoelectric stretcher through multiphysics topology for enhanced photodynamic therapy in cancer treatment, Advances in Engineering Software, 191: pp.103621, 2024.</p><p>20. Mihiro Torisaki, Masatoshi Shimoda, Musaddiq Al Ali. Micro shape optimization for minimizing microstructural thermal stress considering heat conduction, International Journal of Mechanical Sciences, 274: pp.109268, 2024.</p><p>21. Brahim Benaissa, Masakazu Kobayashi, Musaddiq Al Ali, Samir Khatir, Masatoshi Shimoda. A novel exploration strategy for the YUKI algorithm for topology optimization with metaheuristic structural binary-distribution, Engineering Optimization, 57: pp.1198–1218, 2024.</p><p>22. Musaddiq Al Ali, Masatoshi Shimoda, Marc Naguib. Toward automated structural design for controlled vibration characteristics using topology optimization and computer vision in space missions, Applied Sciences, 14: pp.1-12, 2024.</p><p>23. Musaddiq Al Ali, Masatoshi Shimoda, Marc Naguib. Optimizing additive manufacturable structures with computer vision to enhance material efficiency and structural stability, Modelling, 5: pp.1286-1297, 2024.</p><p>24. Rina Nagai, Masatoshi Shimoda, Musaddiq Al Ali. Optimum thickness design method for microshell structure embedded in 3D macrostructure, Finite Elements in Analysis and Design, 242: pp.104266, 2024.</p><p>25. Benaissa Brahim, Musaddiq Al Ali, Bochra Khatir, Morteza Saadatmorad. Analyzing the effects of void characteristics on the compliance of topology optimized structures for additive manufacturing, Advances in Computational Structures, 15: pp.29–40, 2025.</p><p>26. Musaddiq Al Ali, Masatoshi Shimoda. Multiscale topology optimization for enhanced thermal management in lightweight laser-activated porous actuators, Optimization and Engineering, 26: pp.2217–2264, 2025.</p><p>27. Ayu Kamiya, Masatoshi Shimoda, Musaddiq Al Ali. Microstructural shape optimization method for natural vibration design of laminated porous shell structures, Composite Structures, 367: pp.119184, 2025.</p><p>28. Musaddiq Al Ali. Toward Large Language Model-Driven Symbolic Topology Optimisation for Rapid Structural Concept Generation in Manufacturable Design, Journal of Manufacturing and Materials Processing, 10(4): pp.117, 2026. DOI: https://doi.org/10.3390/jmmp10040117</p><p>29. Suresh Prasanna C., Musaddiq Al Ali, Artoni Kevin R. Ang, Masaharu Matsunami, Tsunehiro Takeuchi. Geometric decoupling of thickness and thermal gradient in wearable thermoelectric generators via a stair-shaped architecture, Chemical Engineering Journal, 539: pp.177006, 2026. DOI: https://doi.org/10.1016/j.cej.2026.177006</p><p>30. Hiroki Kawabe, Kaito Ohtani, Yusibo Yang, Musaddiq Al Ali, Kentaro Yaji. Distortion-minimized de-homogenization for optimization of cell-size distribution in TPMS structures, Additive Manufacturing, 127: 105311, 2026. DOI: https://doi.org/10.1016/j.addma.2026.105311</p><p>31. Yusibo Yang, Shuzhi Xu, Musaddiq Al Ali, Kentaro Yaji, Kikuo Fujita. Data-driven topology design and experimental validation of hyperelastic auxetic metamaterials, Materials &amp; Design, 271: 117247, 2026.</p><p>32. Musaddiq Al Ali. Concurrent and Hierarchical Multiscale Topology Optimization of Porous Structures under Steady and Transient Hygroelastic Loading, European Journal of Mechanics - A/Solids, in press, 2026.</p><h4>Book chapters</h4><p>1. “Chapter 18: Deep Neural Network and YUKI Algorithm for Inner Damage Characterization Based on Elastic Boundary Displacement” in “Lecture notes in Civil Engineering”, - Nasreddine Amoura, Brahim Benaissa, Musaddiq Al Ali, Samir Khatir, Springer, 2023.</p><p>2. “Chapter 22: Concurrent Multiscale Hybrid Topology Optimization for Light Weight Porous Soft Robotic Hand with High Cellular Stiffness” in “Lecture notes in Civil Engineering”, Musaddiq Al Ali, Masatoshi Shimoda, Brahim Benaissa, Masakazu Kobayashi, Springer, 2023.</p><p>3. “Chapter 14: Exploring Concurrent Multi-materials and Multiscale Hybrid Topology Optimization for Lightweight Porous Gripping Mechanism” in “Proceedings of the International Conference of Steel and Composite for Engineering Structures”, Musaddiq Al Ali, Brahim Benaissa, Samir Khatir, Masatoshi Shimoda, Masakazu Kobayashi, Paul Vignon, Ameer Al-Shawk, and Béatrice Lay, Springer, 2024.</p><p>4. "Chapter 23: Damage tolerance in topologically optimized structures: exploring structural integrity through worst-case damage optimization", Proceedings of the international conference of steel and composite for engineering structures, Brahim Benaissa, Musaddiq Al Ali, Masakazu Kobayashi, Thanh Cuong-Le, Samir Khatir, Springer, 2024.</p><h4>Books</h4><p>1. Musaddiq Al Ali, Fundamentals of Orthopedic Design with Non-parametric Optimization, Springer, 2024.</p><p>2. Musaddiq Al Ali, Advanced techniques in porous structure design for additive manufacturing, Wiley,2025.</p><p>3. Musaddiq Al Ali, Slosh Dynamics: Theory and Practice, Elsevier,2026.</p></div><p hidden="" id="none">No matching publications.</p></div><button id="more">Show all publications</button></section><section class="wrap pad blank" id="lectures"><h2>Lectures</h2></section><section class="wrap pad blank" id="students"><h2>Student Projects</h2></section></main>
+<footer><div class="wrap"><b>© Musaddiq Al Ali</b><a href="mailto:alali@syd.mech.eng.osaka-u.ac.jp">Email →</a><a href="https://orcid.org/0000-0001-8791-2122">ORCID →</a><a href="https://researchmap.jp/MusaddiqAlAli">researchmap →</a><a href="https://github.com/musaddiqalali">GitHub →</a><a href="https://www.linkedin.com/in/musaddiq-a-525377153/">LinkedIn →</a></div></footer><script>
+const menu=document.querySelector('#menu'),nav=document.querySelector('nav'),box=document.querySelector('input'),more=document.querySelector('#more');
+function toggle(open){menu.setAttribute('aria-expanded',open);nav.classList.toggle('open',open)}
+menu.onclick=()=>toggle(!nav.classList.contains('open'));
+let expanded=false;
+function filter(){
+let h,count=0,q=box.value.trim().toLowerCase();
+for(const e of document.querySelector('#results').children){
+ if(e.tagName==='H4'){h=e;h.hidden=true;continue}
+ const match=e.textContent.toLowerCase().includes(q);
+ if(match)count++;
+ e.hidden=!match||(!q&&!expanded&&count>5);
+ if(!e.hidden&&h)h.hidden=false;
+}
+document.querySelector('#none').hidden=count>0;
+more.hidden=!!q||count<=5;
+more.textContent=expanded?'Show fewer publications':'Show all publications ('+count+')';
+}
+box.oninput=filter;filter();
+more.onclick=()=>{expanded=!expanded;filter();if(!expanded)document.querySelector('#publications').scrollIntoView()};
+document.querySelectorAll('a[href^="#"]').forEach(a=>a.onclick=()=>{
+ toggle(false);
+ openProgramme(a.hash);
+ if(a.hash==='#publications'){box.value=a.dataset.topic||'';filter()}
+});
+function highlight(){nav.querySelectorAll('a').forEach(a=>a.classList.toggle('active',a.hash===(location.hash||'#home')))}
+window.addEventListener('hashchange',highlight);highlight();
+
+function openProgramme(hash){
+ const target=document.getElementById(hash.slice(1));
+ if(!target||!target.classList.contains('programme'))return;
+ document.querySelectorAll('details.programme[open]').forEach(d=>{if(d!==target)d.open=false});
+ target.open=true;
+ nav.querySelectorAll('a').forEach(a=>a.classList.toggle('active',a.hash==='#projects'));
+}
+function syncProjectHash(){openProgramme(location.hash)}
+window.addEventListener('hashchange',syncProjectHash);
+syncProjectHash();
+</script></body></html>
