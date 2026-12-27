@@ -1,0 +1,35 @@
+Scientific references
+https://darioamodei.com/
+https://www.hertzfoundation.org/people/dario-amodei/
+https://www.kva.se/en/news/the-nobel-prize-in-physics-2024/
+https://oracc.museum.upenn.edu/epsd2/cbd/sux/o0029424.html
+https://www.metmuseum.org/essays/the-ubaid-period-5500-4000-b-c
+https://www.whipplemuseum.cam.ac.uk/explore-whipple-collections/calculating-devices/mechanical-calculation
+https://escholarship.org/content/qt9n66n430/qt9n66n430.pdf
+https://www.cambridge.org/core/books/abs/dynamic-data-assimilation/newton-and-quasinewton-methods/6D7A013D2313AD12260A1F1E8BC3DC77
+
+Images and sources
+hero.png: AI-generated illustration.
+flow.jpg: https://www.tintschl.de/en/fluid-mechanics/about-us
+microstructure.png: https://www.ebsd.jp/ebsd-techniques/channeling-contrast-imaging
+neurons.jpg: NIH NICHD, Jun Chen, https://retreat.nichd.nih.gov/pastretreats/2008/2008images.html
+amodei.jpg: https://www.forbesuruguay.com/innovacion/alerta-ia-anthropic-bloquea-cuentas-claude-vinculadas-desarrollo-armas-biologicas-n97647
+hopfield.jpg: https://www.princeton.edu/news/2018/12/10/princeton-alumna-frances-arnold-emeritus-professor-john-hopfield-awarded-franklin
+hinton.jpg: https://aiforgood.itu.int/speaker/geoffrey-hinton/
+plan.jpg: Louvre, https://collections.louvre.fr/en/ark:/53355/cl010119540
+bracket.png: https://www.3dsystems.com/images/dmp-metal-bracket-300dpi
+pascal.jpg: Tieum512, https://commons.wikimedia.org/wiki/File:Machine_a_Calculer_Blaise_Pascale_1642_-_Musée_des_arts_et_métiers.jpg
+leibniz.jpg: https://commons.wikimedia.org/wiki/File:Rechenmaschine_von_Leibniz_(Nachbau)_07.jpg
+newton.webp: Kneller portrait (public domain), https://www.iflscience.com/this-is-what-isaac-newton-looked-like-66946
+cauchy.jpg: https://www.thefamouspeople.com/profiles/augustin-cauchy-588.php
+mainframe.jpg: https://www.computerhistory.org/timeline/computers/
+rocket.jpg: https://aeromagazine.uol.com.br/media/uploads/missao-artemis-boeing.jpg
+chip.jpg: https://images.unsplash.com/photo-1543722615-dbf5edf1a00d
+
+Additional historical references (memory and quasi-Newton slides)
+IBM 1401 historical core memory configurations: https://ibm1401.computerhistory.org/1401GuidePosterV9.html
+IBM historical FAQ (2,000 character configuration): https://www.infania.net/misc/ibmhistory/pdf/faq.pdf
+BFGS history: https://www.informs.org/Explore/History-of-O.R.-Excellence/O.R.-Methodologies/Optimization-Mathematical-Programming
+Nocedal, J. (1980). Updating Quasi-Newton Matrices With Limited Storage. Mathematics of Computation 35, 773–782. https://doi.org/10.1090/S0025-5718-1980-0572855-7
+
+Part II: Osaka University, 後期第4課題 数理計画法と最適設計, supplied 講義スライド.pdf (2016, 29 pp.). Page numbers are shown in the corresponding sections. New diagrams and simulation code are original educational implementations.
