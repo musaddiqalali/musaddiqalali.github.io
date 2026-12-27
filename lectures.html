@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Interactive engineering lectures by Musaddiq Al Ali.">
+<title>Lectures | Musaddiq Al Ali</title>
+<style>
+:root{color-scheme:light;--ink:#102944;--muted:#486074;--line:#d9e3eb;--accent:#007570;--navy:#091e34;--mint:#5de0cc}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#f6f8fa;color:var(--ink);font:16px/1.65 Arial,sans-serif;display:flex;flex-direction:column;min-height:100vh}main{flex:1}
+a{color:inherit;text-decoration:none}a:focus-visible,button:focus-visible{outline:3px solid #00a69a;outline-offset:5px}
+.wrap{width:min(1160px,89%);margin:auto}
+header{position:sticky;top:0;z-index:5;background:white;border-bottom:1px solid #e8edf1}header .wrap,nav,.brand,footer .wrap{display:flex;align-items:center;gap:30px}header .wrap{justify-content:space-between;height:84px}.brand{font:bold 22px Arial;gap:11px;letter-spacing:-.8px;white-space:nowrap}nav,footer{font-size:14px;font-weight:bold}nav a{white-space:nowrap}nav .active,nav a:hover{color:#00847f}.students{border:1px solid #137875;padding:10px 16px;border-radius:5px;color:#066864}#menu{display:none}
+.hero{color:white;background:radial-gradient(ellipse at 88% 10%,#164659,transparent 60%),#081d34;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:1fr 0.85fr;gap:65px;align-items:center;min-height:375px;padding:58px 0}
+.eyebrow{font:bold 12px Arial;letter-spacing:2px;text-transform:uppercase;color:var(--accent);display:flex;align-items:center;gap:12px}.eyebrow::before{content:"";display:block;width:26px;height:2px;background:currentColor}.hero .eyebrow{color:#66e2d1}
+h1,h2{font:normal clamp(46px,6vw,78px)/1.08 Georgia,serif;letter-spacing:-.045em;margin:14px 0 18px}h2{font-size:clamp(29px,4vw,46px);margin:8px 0 28px}.hero p{color:#c4d5e4;font-size:clamp(16px,1.6vw,19px);max-width:530px;margin:0}
+.plot{width:100%;aspect-ratio:1.65;display:block;border:1px solid #477082;border-radius:13px;background:#0d2b40}
+.figure-note{font-size:12px;color:#bed1de;margin:9px 0 0}
+.catalogue{padding:58px 0 82px}.section-head{display:flex;justify-content:space-between;align-items:end;gap:20px}.section-head p{color:var(--muted);margin:0 0 30px}
+.lecture-card{display:grid;grid-template-columns:minmax(220px,0.74fr) minmax(0,1.26fr);border:1px solid var(--line);border-radius:12px;overflow:hidden;background:white;box-shadow:0 10px 40px #10294409;transition:box-shadow .2s,border-color .2s}.lecture-card:hover{border-color:#90c9c4;box-shadow:0 12px 38px #10294414}
+.cover{display:flex;flex-direction:column;justify-content:space-between;padding:32px;background:radial-gradient(ellipse at 95% 0,#205665,transparent 68%),#0c283d;color:white;min-height:283px;position:relative;overflow:hidden}
+.cover::after{content:"";position:absolute;inset:0;pointer-events:none;opacity:.11;background-image:linear-gradient(#85dcce 1px,transparent 1px),linear-gradient(90deg,#85dcce 1px,transparent 1px);background-size:25px 25px;mask-image:linear-gradient(to bottom right,transparent,#000)}
+.cover-label,.equation,.cover-foot{position:relative;z-index:1}.cover-label{color:#7cddd0;font-size:12px;letter-spacing:1.7px;font-weight:700;text-transform:uppercase}.equation{font:italic 39px/1.2 Georgia,serif;letter-spacing:-1px}.equation span{display:block;font:normal 15px/1.5 Georgia,serif;color:#bed8e0;margin-top:9px;letter-spacing:0}.cover-foot{font-size:13px;color:#d0e2e9}
+.card-body{padding:36px 42px;display:flex;flex-direction:column;align-items:flex-start}.course-type{font-size:13px;color:var(--accent);font-weight:bold}.card-body h3{font:normal clamp(27px,3vw,35px)/1.2 Georgia,serif;letter-spacing:-.7px;margin:13px 0 12px}.card-body p{color:var(--muted);max-width:520px;margin:0 0 27px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:26px;background:var(--mint);color:#062336;border-radius:5px;padding:14px 22px;font:bold 14px Arial;transition:background .2s;margin-top:auto}.btn:hover{background:#99f3e5}.btn span{font-size:21px;line-height:1}
+.back{display:inline-flex;align-items:center;gap:9px;color:var(--accent);font-weight:700;font-size:14px;margin-top:31px}.back:hover{text-decoration:underline}footer{background:var(--navy);color:white}footer .wrap{padding:32px 0;flex-wrap:wrap}footer b{margin-right:auto}footer a:hover{color:var(--mint)}
+@media(max-width:1000px){#menu{display:block;padding:10px 14px;border:0;border-radius:5px;background:var(--mint);color:#062336;font-weight:bold;cursor:pointer}nav{display:none}nav.open{display:grid;position:absolute;top:84px;left:0;right:0;background:white;padding:24px 6%;gap:18px;box-shadow:0 8px 15px #10294412}nav .students{justify-self:start}.hero .wrap{gap:30px}}
+@media(max-width:740px){header .wrap{height:70px}nav.open{top:70px}.brand{font-size:18px;gap:6px}.brand svg{width:33px}.hero .wrap{grid-template-columns:1fr;gap:28px;padding:45px 0 34px}.hero h1{font-size:51px}.plot{max-height:270px}.catalogue{padding:38px 0 60px}.section-head{display:block}.section-head p{margin-top:-15px}.lecture-card{grid-template-columns:1fr}.cover{min-height:240px;padding:25px}.card-body{padding:27px}.card-body .btn{width:100%}.equation{font-size:34px}footer .wrap{gap:14px}footer b{width:100%}}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
+</style>
+<!-- Google AdSense: replace ca-pub-XXXXXXXXXXXXXXXX with your publisher ID. -->
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-XXXXXXXXXXXXXXXX" crossorigin="anonymous"></script>
+</head>
+<body>
+<header><div class="wrap"><a class="brand" href="index.html#home"><svg fill="none" height="38" stroke-width="5" viewbox="0 0 44 38" width="44"><path d="M3 33L18 5L33 33" stroke="#102944"></path><path d="M14 33L28 7L42 33" stroke="#008882"></path></svg>Musaddiq Al Ali</a><button aria-expanded="false" id="menu">Menu ☰</button><nav><a class="index" href="index.html#home">Home</a><a class="profile" href="index.html#profile">Profile</a><a class="projects" href="index.html#projects">Projects</a><a class="publications" href="index.html#publications">Publications</a><a class="lectures active" href="lectures.html" aria-current="page">Lectures</a><a class="students" href="index.html#students">Student Projects</a></nav></div></header>
+<main>
+<section class="hero">
+<div class="wrap">
+<div>
+<div class="eyebrow">Teaching &amp; learning</div>
+<h1>Lectures</h1>
+<p>Interactive learning materials in engineering design, computational mechanics and numerical optimisation.</p>
+</div>
+<div>
+<canvas class="plot" id="optimizationPlot" role="img" aria-label="Illustrative two-dimensional quadratic objective function with contours and a gradient descent path toward its minimum.">Illustration of numerical optimisation.</canvas>
+<p class="figure-note">Numerical optimisation: a gradient descent path on an objective function.</p>
+</div>
+</div>
+</section>
+<section class="wrap catalogue" aria-labelledby="catalogue-title">
+<div class="section-head"><div><h2 id="catalogue-title">Available lectures</h2></div></div>
+<article class="lecture-card">
+<div class="cover" aria-hidden="true">
+<div class="cover-label">Numerical optimisation</div>
+<div class="equation">min <i>f</i>(<b>x</b>)<span>subject to g<sub>i</sub>(<b>x</b>) ≤ 0</span></div>
+<div class="cover-foot">Engineering design · computational methods</div>
+</div>
+<div class="card-body">
+<div class="course-type">Interactive lecture · Japanese</div>
+<h3>Numerical optimization lecture 1</h3>
+<p>Explore the principles of numerical optimisation and engineering design through interactive lecture materials.</p>
+<a class="btn" href="Engineering_Interactive_Lecture_Japanese_Complete/index.html">Open lecture <span aria-hidden="true">→</span></a>
+</div>
+</article>
+<a href="index.html#home" class="back">← Back to main website</a>
+</section>
+</main>
+<footer><div class="wrap"><b>© Musaddiq Al Ali</b><a href="mailto:alali@syd.mech.eng.osaka-u.ac.jp">Email →</a><a href="https://orcid.org/0000-0001-8791-2122">ORCID →</a><a href="https://researchmap.jp/MusaddiqAlAli">researchmap →</a><a href="https://github.com/musaddiqalali">GitHub →</a><a href="https://www.linkedin.com/in/musaddiq-a-525377153/">LinkedIn →</a></div></footer>
+<script>
+const menu=document.getElementById('menu'),nav=document.querySelector('nav');
+menu.addEventListener('click',()=>{const open=nav.classList.toggle('open');menu.setAttribute('aria-expanded',String(open))});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&nav.classList.contains('open')){nav.classList.remove('open');menu.setAttribute('aria-expanded','false');menu.focus()}});
+const canvas=document.getElementById('optimizationPlot');
+function drawPlot(){
+ const w=canvas.clientWidth,h=canvas.clientHeight;
+ if(!w||!h)return;
+ const d=Math.min(devicePixelRatio||1,2);
+ canvas.width=Math.round(w*d); canvas.height=Math.round(h*d);
+ const ctx=canvas.getContext('2d');ctx.scale(d,d);
+ ctx.fillStyle='#0d2b40';ctx.fillRect(0,0,w,h);
+ const m=24,scale=Math.min((w-2*m)/10,(h-2*m)/6),cx=w*.55,cy=h*.52;
+ const X=x=>cx+x*scale,Y=y=>cy-y*scale;
+ ctx.strokeStyle='#315266';ctx.lineWidth=.65;
+ for(let k=-6;k<=6;k++){ctx.beginPath();ctx.moveTo(X(k),m);ctx.lineTo(X(k),h-m);ctx.stroke()}
+ for(let k=-4;k<=4;k++){ctx.beginPath();ctx.moveTo(m,Y(k));ctx.lineTo(w-m,Y(k));ctx.stroke()}
+ // Contours of f(x,y)=(x^2+3y^2)/2, centred on the origin.
+ for(let i=1;i<=9;i++){
+   const r=i*.54;
+   ctx.beginPath();ctx.ellipse(cx,cy,r*scale,r*scale/Math.sqrt(3),0,0,2*Math.PI);
+   ctx.strokeStyle=i%2===0?'#5acaba':'#327c81';ctx.lineWidth=i%2===0?1.4:.9;ctx.stroke()
+ }
+ // Gradient descent with fixed step size 0.28 for the quadratic objective.
+ let x=-4.0,y=1.9;const path=[[x,y]];
+ for(let i=0;i<8;i++){x-=.28*x;y-=.28*3*y;path.push([x,y])}
+ ctx.strokeStyle='#f8d28b';ctx.lineWidth=2.4;ctx.beginPath();
+ path.forEach(([x,y],i)=>i?ctx.lineTo(X(x),Y(y)):ctx.moveTo(X(x),Y(y)));ctx.stroke();
+ path.forEach(([x,y],i)=>{ctx.beginPath();ctx.arc(X(x),Y(y),i===0?4.5:2.9,0,Math.PI*2);ctx.fillStyle='#f8d28b';ctx.fill()});
+ ctx.fillStyle='#f4fcfc';ctx.beginPath();ctx.arc(cx,cy,4,0,Math.PI*2);ctx.fill();
+ ctx.font='12px Arial';ctx.fillText('Minimum',cx+9,cy-9);
+ ctx.fillStyle='#b3d6dc';ctx.fillText('f(x, y)',m,m-7);
+}
+drawPlot();if('ResizeObserver'in window)new ResizeObserver(drawPlot).observe(canvas);else window.addEventListener('resize',drawPlot);
+</script>
+</body>
+</html>
